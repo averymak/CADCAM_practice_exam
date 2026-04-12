@@ -1,0 +1,756 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+
+\title{\textbf{MECH 4705 --- CAD/CAM Practice Test}}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+\textit{Circle the best answer for each question.}
+
+\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 1 - INTRODUCTION
+% -------------------------------------------------------
+\section*{Chapter 1: Introduction to CAD/CAM}
+
+% Q1
+\noindent\textbf{Q1.} Which of the following best describes what the design \textbf{analysis} sub-process involves?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Collecting relevant design information and conducting a feasibility study
+    \item Stress analysis, interference checking, kinematic analysis, and thermal/flow analysis
+    \item Selecting manufacturing processes and programming NC/CNC machines
+    \item Creating parametric models to allow quick changes to dimensions and constraints
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The analysis sub-process involves stress analysis, interference checking, kinematic analysis, and thermal and flow analysis, as well as design optimization and evaluation techniques such as rapid prototyping or photorealistic rendering.}
+
+\bigskip\hrule\bigskip
+
+% Q2
+\noindent\textbf{Q2.} Which tool is primarily used for design documentation in the design process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Finite element modelling software
+    \item Computer-aided drafting
+    \item Computer-aided process planning (CAPP)
+    \item Parametric solid modelling
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Computer-aided drafting is the primary tool used for design documentation. It is the final stage of the design process, and drawings are typically derived from 3D models.}
+
+\bigskip\hrule\bigskip
+
+% Q3
+\noindent\textbf{Q3.} What is the \textbf{first} step in the manufacturing process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Production
+    \item Quality control
+    \item Process planning
+    \item NC/CNC programming
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The manufacturing process begins with process planning, using drawings from the design process, and ends with the final product.}
+
+\bigskip\hrule\bigskip
+
+% Q4
+\noindent\textbf{Q4.} Which of the following correctly lists four outputs that process planning leads to?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Production plan, materials order, design of jigs and fixtures, machine programming
+    \item Production plan, quality control, shipping, machine programming
+    \item Materials order, feasibility study, design specifications, machine programming
+    \item Design of jigs and fixtures, packaging, marketing, production plan
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Process planning leads to: a production plan, materials order, design of jigs and fixtures, and machine programming.}
+
+\bigskip\hrule\bigskip
+
+% Q5
+\noindent\textbf{Q5.} What is CAPP software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Software that generates 3D solid models from 2D drawings
+    \item Software that aids in process planning, including programming NC machines; difficult to fully automate
+    \item Software used exclusively for quality control in the manufacturing process
+    \item Software that embodies computer graphics to facilitate engineering functions
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Computer-Aided Process Planning (CAPP) software aids in the process planning stage. It is difficult to automate 100\% and is available to program numerical control (NC) machines.}
+
+\bigskip\hrule\bigskip
+
+% Q6
+\noindent\textbf{Q6.} What is the purpose of CAD software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To plan, manage, and control manufacturing operations
+    \item To assist in the creation, modification, analysis, and optimization of a design
+    \item To integrate all manufacturing activities from customer needs to final product
+    \item To analyze CAD geometry and predict product behaviour in advance
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAD is the use of computer systems to assist in the creation, modification, analysis, and optimization of a design.}
+
+\bigskip\hrule\bigskip
+
+% Q7
+\noindent\textbf{Q7.} Software that embodies computer graphics and facilitates engineering functions in the design process is classified as:
+
+\begin{enumerate}[label=\Alph*.]
+    \item CAM software
+    \item CAE software
+    \item CAD software
+    \item CAPP software
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Software that embodies computer graphics and facilitates engineering functions in the design process is classified as CAD software.}
+
+\bigskip\hrule\bigskip
+
+% Q8
+\noindent\textbf{Q8.} CAD software may include which of the following?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Geometric tools to manipulate shapes, tolerance analysis, mass property calculations, finite element modelling
+    \item NC programming, process planning, group technology, material requirements planning
+    \item Kinematic analysis, thermal analysis, CFD, injection moulding analysis
+    \item Production planning, quality control, packaging design, shipping logistics
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{CAD software may include: geometric tools to manipulate shapes, tolerance analysis, mass property calculations, and finite element modelling, analysis, and visualization of results.}
+
+\bigskip\hrule\bigskip
+
+% Q9
+\noindent\textbf{Q9.} What is Computer-Aided Manufacturing (CAM) software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A computer system to analyze CAD geometry and predict product behaviour
+    \item A computer system to plan, manage, and control manufacturing operations
+    \item Software that integrates all functions from customer needs to final product
+    \item Software that embodies computer graphics to facilitate engineering functions
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAM is a computer system used to plan, manage, and control manufacturing operations. Numerical control (NC) is its most mature area.}
+
+\bigskip\hrule\bigskip
+
+% Q10
+\noindent\textbf{Q10.} What is the purpose of Material Requirements Planning (MRP)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To determine the sequence of production steps for fabricating an assembly
+    \item To organise similar parts into families based on common manufacturing features
+    \item To determine when and how much raw material needs to be purchased, and to monitor machines on the shop floor
+    \item To generate NC tool paths directly from a CAD model
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{MRP uses computers to determine when and how much raw materials and parts need to be purchased, and to monitor machines on the shop floor to ensure they receive the proper amount of raw material.}
+
+\bigskip\hrule\bigskip
+
+% Q11
+\noindent\textbf{Q11.} CAE is a computer system used to analyze:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Manufacturing process plans
+    \item CAD geometry
+    \item NC part programs
+    \item Material requirements
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAE (Computer-Aided Engineering) is a computer system used to analyze CAD geometry. It allows engineers to see how a product behaves in advance and catch errors.}
+
+\bigskip\hrule\bigskip
+
+% Q12
+\noindent\textbf{Q12.} FEM (Finite Element Modelling) is used to analyze which of the following?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Kinematic motion, injection moulding, electronic circuits, and thermal conductivity
+    \item Stress and deformation, heat transfer, fluid flow, and magnetic field distribution
+    \item Surface finish, tool wear, chip formation, and cutting forces
+    \item Production rates, material costs, machining time, and removal rates
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{FEM is the most widely used method and is used to analyze: stress and deformation, heat transfer, fluid flow, magnetic field distribution, and other continuous field problems.}
+
+\bigskip\hrule\bigskip
+
+% Q13
+\noindent\textbf{Q13.} What is the correct sequence of steps in the basic FEM workflow?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Solve linear equations $\rightarrow$ Discretize the solid $\rightarrow$ Mesh $\rightarrow$ Approximate displacements
+    \item Discretize the solid $\rightarrow$ Mesh $\rightarrow$ Approximate displacements in each element $\rightarrow$ Formulate linear equations $\rightarrow$ Solve linear equations
+    \item Mesh $\rightarrow$ Formulate linear equations $\rightarrow$ Discretize the solid $\rightarrow$ Solve linear equations
+    \item Approximate displacements $\rightarrow$ Mesh $\rightarrow$ Formulate equations $\rightarrow$ Discretize the solid $\rightarrow$ Solve
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The correct FEM workflow is: (1) Discretize the solid, (2) Mesh the 3D solid, (3) Use a simple function to approximate displacements in each element, (4) Formulate a set of linear equations with displacements at each node as unknowns, (5) Solve linear equations.}
+
+\bigskip\hrule\bigskip
+
+% Q14
+\noindent\textbf{Q14.} What is the purpose of Computer-Integrated Manufacturing (CIM)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To automate only the production and quality control stages of manufacturing
+    \item To use computer techniques to integrate all manufacturing activities, translating customer needs into a final product
+    \item To replace human operators entirely in the manufacturing process
+    \item To manage inventory and shipping logistics using computer systems
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CIM uses computer techniques to integrate manufacturing activities, encompassing all functions necessary to translate customer needs into a final product, including marketing, design, production, and after-sales.}
+
+\bigskip\hrule\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 2 - MILLING AND TURNING
+% -------------------------------------------------------
+\section*{Chapter 2: Milling and Turning}
+
+% Q15
+\noindent\textbf{Q15.} Which of the following is an example of a \textbf{single-point} cutting tool operation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item End milling
+    \item Drilling
+    \item Lathe turning
+    \item Face milling with inserts
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{A lathe (where the workpiece rotates) is the classic example of single-point cutting, where cutting occurs at one location. Boring and fly cutters are also single-point tools.}
+
+\bigskip\hrule\bigskip
+
+% Q16
+\noindent\textbf{Q16.} The following image shows which turning operation?
+
+\begin{center}
+    \includegraphics[width=0.25\textwidth]{boring_drilling.png}
+\end{center}
+
+\textit{Note: The left image shows the operation in question.}
+
+\begin{enumerate}[label=\Alph*.]
+    \item Threading
+    \item Knurling
+    \item Boring
+    \item Cutoff
+\end{enumerate}
+
+\textbf{Answer: C (left image) / D would be Drilling (right image)} \\
+\textit{Boring uses a single-point tool to enlarge an existing hole. Drilling uses a rotating drill bit to create a new hole.}
+
+\bigskip\hrule\bigskip
+
+% Q17
+\noindent\textbf{Q17.} Which of the following is an example of \textbf{multi-point} machining?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Lathe turning
+    \item Boring
+    \item Milling
+    \item Fly cutting
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Milling is an example of multi-point machining, where multiple cutting edges engage the workpiece simultaneously.}
+
+\bigskip\hrule\bigskip
+
+% Q18
+\noindent\textbf{Q18.} Which of the following correctly lists the six common milling operations?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Face milling, end/shoulder milling, profile milling, slot milling, slot and groove milling, thread milling and tapping
+    \item Face milling, taper milling, contour milling, slot milling, boring, thread milling
+    \item End milling, profile milling, knurling, slot milling, tapping, facing
+    \item Face milling, end milling, pocketing, trochoidal milling, drilling, chamfering
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{The six common milling operations are: (a) face milling, (b) end or shoulder milling, (c) profile milling, (d) slot milling, (e) slot and groove milling, (f) thread milling and tapping.}
+
+\bigskip\hrule\bigskip
+
+% Q19
+\noindent\textbf{Q19.} Which of the following statements correctly describes \textbf{conventional milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting edge meets workpiece at top of cut; chip width starts at maximum and decreases; better surface finish
+    \item Cutting edge meets workpiece at bottom of cut; chip width starts from zero and increases; rougher surface finish; higher tool wear
+    \item Cutting edge meets workpiece at top of cut; chip width starts from zero and increases; lower tool wear
+    \item Cutting edge meets workpiece at bottom of cut; chip width starts at maximum; used mainly in CNC machining
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In conventional milling, the cutting edge meets the workpiece at the bottom of the cut, the chip width starts from zero and increases, resulting in a rougher surface finish and higher tool wear. It is often used for roughing and pushes the machine table away (backlash).}
+
+\bigskip\hrule\bigskip
+
+% Q20
+\noindent\textbf{Q20.} Which of the following statements correctly describes \textbf{climb milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting edge meets workpiece at bottom of cut; chip starts from zero; rougher surface finish; pushes table away
+    \item Cutting edge meets workpiece at top of cut; chip starts at maximum and decreases; better surface finish; lower tool wear
+    \item Cutting edge meets workpiece at top of cut; chip starts from zero; higher tool wear; used for roughing
+    \item Cutting edge meets workpiece at bottom; chip starts at maximum; used in conventional machining for roughing
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In climb milling, the cutting edge meets the workpiece at the top of the cut, the chip starts at maximum thickness and decreases to zero, resulting in a better surface finish and lower tool wear. It is mainly used in CNC machining with zero backlash.}
+
+\bigskip\hrule\bigskip
+
+% Q21
+\noindent\textbf{Q21.} Which milling method produces a \textbf{better surface finish}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Conventional milling
+    \item Climb milling
+    \item Both produce the same surface finish
+    \item It depends on the spindle speed only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Climb milling produces a better surface finish compared to conventional milling.}
+
+\bigskip\hrule\bigskip
+
+% Q22
+\noindent\textbf{Q22.} Which milling method results in \textbf{lower tool wear}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Conventional milling
+    \item Climb milling
+    \item Both result in the same tool wear
+    \item Neither; tool wear depends only on workpiece material
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Climb milling results in lower tool wear compared to conventional milling.}
+
+\bigskip\hrule\bigskip
+
+% Q23
+\noindent\textbf{Q23.} Which of the following correctly lists the six types of drilling operations?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Core drilling, step drilling, counterboring, countersinking, reaming, centre drilling
+    \item Core drilling, tapping, counterboring, chamfering, reaming, boring
+    \item Step drilling, facing, countersinking, threading, reaming, knurling
+    \item Centre drilling, profile drilling, slot drilling, counterboring, reaming, chamfering
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{The six types of drilling operations are: core drilling, step drilling, counterboring, countersinking, reaming, and centre drilling.}
+
+\bigskip\hrule\bigskip
+
+% Q24 - Orthogonal machining diagram
+\noindent\textbf{Q24.} In the orthogonal machining diagram below, which labels are missing from positions [1] and [2]?
+
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{orthogonal_machining.png}
+\end{center}
+
+\textit{In the diagram, [1] refers to the surface directly produced by the cutting action, and [2] refers to the face of the tool over which the chip slides.}
+
+\begin{enumerate}[label=\Alph*.]
+    \item [1] Flank face, [2] Rake face
+    \item [1] Shear plane, [2] Flank face
+    \item [1] Rake face, [2] Shear plane
+    \item [1] Rake face, [2] Flank face
+\end{enumerate}
+
+\textbf{Answer: D} \\
+\textit{The rake face is the surface over which the chip slides, and the flank face is the relief surface below the cutting edge.}
+
+\bigskip\hrule\bigskip
+
+% Q25
+\noindent\textbf{Q25.} In orthogonal machining, which parameters are \textbf{directly controlled} by the operator?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Chip thickness ($t_c$) and shear angle ($\phi$)
+    \item Cutting depth ($t_0$) and rake angle ($\alpha$)
+    \item Chip thickness ($t_c$) and rake angle ($\alpha$)
+    \item Cutting depth ($t_0$) and shear angle ($\phi$)
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The controlled parameters in orthogonal machining are cutting depth ($t_0$) and rake angle ($\alpha$). Chip thickness ($t_c$) is indirectly controlled and can only be measured after machining.}
+
+\bigskip\hrule\bigskip
+
+% Q26
+\noindent\textbf{Q26.} Which of the following are \textbf{factors that influence} the cutting process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tool material, workpiece material, cutting speed, cutting fluids, machine tool characteristics
+    \item Surface finish, tool wear, temperature rise, force and energy, type of chip produced
+    \item Production rate, material cost, number of passes, fixture design, spindle power
+    \item Chip thickness, shear angle, rake angle, flank angle, relief angle
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Factors that influence the cutting process (inputs) include: tool material and coatings, tool shape/finish/sharpness, workpiece material and condition, cutting speed/feed/depth of cut, cutting fluids, machine tool characteristics, and workpiece holding/fixture.}
+
+\bigskip\hrule\bigskip
+
+% Q27
+\noindent\textbf{Q27.} Which of the following are \textbf{characteristics influenced} by the cutting process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tool material, workpiece material, cutting speed, cutting fluids
+    \item Type of chip produced, force and energy dissipated, temperature rise, tool wear, surface finish
+    \item Production rate, material cost, number of passes, fixture design
+    \item Rake angle, shear angle, chip thickness, depth of cut
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Characteristics influenced (outputs) by the cutting process include: type of chip produced, force and energy dissipated during cutting, temperature rise in the workpiece/tool/chip, tool wear and failure, and surface finish.}
+
+\bigskip\hrule\bigskip
+
+% Q28
+\noindent\textbf{Q28.} Which of the following best defines \textbf{cutting speed} ($v_c$)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The thickness of material removed by one pass of the cutter
+    \item The relative velocity of the cutter advancing along the workpiece (distance per revolution)
+    \item The relative velocity of the workpiece surface and tool cutting edge (e.g.\ m/min)
+    \item The rotational speed of the spindle in revolutions per minute
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Cutting speed is the relative velocity of the workpiece surface and the tool cutting edge, typically expressed in m/min.}
+
+\bigskip\hrule\bigskip
+
+% Q29
+\noindent\textbf{Q29.} A milling cutter with diameter $D_c = 20$~mm is used with a cutting speed of $v_c = 200$~m/min. Calculate the spindle speed $n$.
+
+\[
+n = \frac{v_c \times 1000}{\pi \times D_c}
+\]
+
+\begin{enumerate}[label=\Alph*.]
+    \item $n \approx 1592$~rev/min
+    \item $n \approx 3183$~rev/min
+    \item $n \approx 637$~rev/min
+    \item $n \approx 2546$~rev/min
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$n = \frac{200 \times 1000}{\pi \times 20} = \frac{200000}{62.83} \approx 3183$~rev/min.}
+
+\bigskip\hrule\bigskip
+
+% Q30
+\noindent\textbf{Q30.} In the milling formula $f_z = \frac{v_f}{n \times z_c}$, what does $z_c$ represent?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The axial depth of cut
+    \item The number of teeth (flutes) on the cutter
+    \item The z-axis coordinate of the cutter
+    \item The feed per revolution
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$z_c$ is the number of teeth (flutes) on the cutter.}
+
+\bigskip\hrule\bigskip
+
+% Q31
+\noindent\textbf{Q31.} A milling cutter has $z_c = 4$ teeth and a spindle speed of $n = 1000$~rev/min. The table feed speed is $v_f = 400$~mm/min. Calculate the feed per tooth $f_z$.
+
+\begin{enumerate}[label=\Alph*.]
+    \item $f_z = 0.05$~mm/tooth
+    \item $f_z = 0.10$~mm/tooth
+    \item $f_z = 0.20$~mm/tooth
+    \item $f_z = 0.40$~mm/tooth
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$f_z = \frac{v_f}{n \times z_c} = \frac{400}{1000 \times 4} = 0.10$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q32
+\noindent\textbf{Q32.} What is $f_z$?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Feed per revolution (mm/rev)
+    \item Table feed speed (mm/min)
+    \item Feed per tooth (mm/tooth)
+    \item Axial depth of cut (mm)
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{$f_z$ is the feed per tooth, expressed in mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q33
+\noindent\textbf{Q33.} A milling operation has $a_e = 10$~mm, $a_p = 5$~mm, and $v_f = 300$~mm/min. Calculate the material removal rate $Q$.
+
+\[
+Q = \frac{a_e \times a_p \times v_f}{1000}
+\]
+
+\begin{enumerate}[label=\Alph*.]
+    \item $Q = 1.5$~cm$^3$/min
+    \item $Q = 15$~cm$^3$/min
+    \item $Q = 150$~cm$^3$/min
+    \item $Q = 0.15$~cm$^3$/min
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{$Q = \frac{10 \times 5 \times 300}{1000} = \frac{15000}{1000} = 15$~cm$^3$/min.}
+
+\bigskip
+
+\textbf{Correction:} $Q = \frac{10 \times 5 \times 300}{1000} = 15$~cm$^3$/min, so \textbf{Answer: B}.
+
+\bigskip\hrule\bigskip
+
+% Q34
+\noindent\textbf{Q34.} A milling cutter with $D_c = 50$~mm operates with $f_z = 0.1$~mm and $a_e = 10$~mm (where $a_e/D_c = 0.2 \leq 0.1$ does not apply, so use side/face milling formula). Using the formula $h_m = f_z \sqrt{\frac{a_e}{D_c}}$ (valid when $a_e/D_c \leq 0.1$), if instead $a_e = 4$~mm, calculate the average chip thickness.
+
+\begin{enumerate}[label=\Alph*.]
+    \item $h_m \approx 0.028$~mm
+    \item $h_m \approx 0.045$~mm
+    \item $h_m \approx 0.063$~mm
+    \item $h_m \approx 0.089$~mm
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{$h_m = 0.1 \times \sqrt{\frac{4}{50}} = 0.1 \times \sqrt{0.08} = 0.1 \times 0.283 \approx 0.028$~mm.}
+
+\bigskip
+
+\textbf{Correction:} $h_m = 0.1 \times \sqrt{0.08} \approx 0.028$~mm, so \textbf{Answer: A}.
+
+\bigskip\hrule\bigskip
+
+% Q35
+\noindent\textbf{Q35.} For which of the following situations would you use a \textbf{lower cutting speed}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Light cuts, softer materials, maximum production rates, hand feed operations
+    \item Heavy cuts, hard materials, abrasive materials, maximum cutter life, minimum tool wear
+    \item Non-metallic materials, frail workpiece, better finishes, higher rakes
+    \item Softer materials, light cuts, frail set-ups, better finishes
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Lower cutting speeds are used for: heavy cuts, hard materials, tough materials, abrasive materials, maximum cutter life, and minimum tool wear.}
+
+\bigskip\hrule\bigskip
+
+% Q36
+\noindent\textbf{Q36.} For which of the following situations would you use a \textbf{higher cutting speed}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Hard materials, abrasive materials, maximum cutter life, heavy cuts
+    \item Light cuts, softer materials, non-metallic, frail workpiece, maximum production rates, better finishes, hand feed operations
+    \item Frail set-ups, deep slots, hard to machine materials, fine tooth cutters
+    \item Saws and end mills, light finishing cuts, frail cutters, deep slots
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Higher cutting speeds are used for: light cuts, softer materials, non-metallic, frail workpiece or set-up, maximum production rates, better finishes, hand feed operations, and higher rakes (HSS cutters).}
+
+\bigskip\hrule\bigskip
+
+% Q37
+\noindent\textbf{Q37.} For which of the following situations would you use a \textbf{lower feed rate}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Face and slab milling, coarse tooth cutters, heavy roughing cuts, rigid set-ups
+    \item Saws/end mills/form cutters, fine tooth cutters, frail cutters, light and finishing cuts, deep slots, hard materials, frail set-ups
+    \item Rugged cutters, abrasive materials, easy to machine materials, coarse cutters
+    \item Light cuts, softer materials, hand feed operations, non-metallic materials
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Lower feed ranges are used for: saws, end mills and form cutters, fine tooth cutters, frail and small cutters, light and finishing cuts, deep slots, hard to machine materials, and frail set-ups.}
+
+\bigskip\hrule\bigskip
+
+% Q38
+\noindent\textbf{Q38.} For which of the following situations would you use a \textbf{higher feed rate}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Fine tooth cutters, light finishing cuts, deep slots, frail set-ups
+    \item Saws and end mills, hard to machine materials, frail cutters, frail set-ups
+    \item Face and slab milling, coarse tooth cutters, heavy roughing cuts, abrasive materials, easy to machine materials, rigid set-ups
+    \item Non-metallic materials, softer materials, hand feed operations, light cuts
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Higher feed ranges are used for: face and slab milling, coarse tooth cutters, rugged cutters, heavy roughing cuts, abrasive materials, easy to machine materials, and rigid set-ups.}
+
+\bigskip\hrule\bigskip
+
+% Q39 - Cutting data table questions
+\noindent\textbf{Q39.} Using the cutting data table below, what is the feed per tooth ($f_z$) for \textbf{Non-Ferrous Aluminum ($<$10\% Si)} when using a \textbf{10~mm end mill}?
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{cutting_data_table.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item 0.045 mm/tooth
+    \item 0.063 mm/tooth
+    \item 0.093 mm/tooth
+    \item 0.127 mm/tooth
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{From the table, for Non-Ferrous Aluminum $<$10\% Si with a 10~mm end mill, $f_z = 0.093$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q40
+\noindent\textbf{Q40.} Using the cutting data table above, what is the \textbf{maximum cutting speed} ($v_c$) for \textbf{Non-Ferrous Brass}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item 600 m/min
+    \item 450 m/min
+    \item 275 m/min
+    \item 300 m/min
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{From the table, the maximum cutting speed for Non-Ferrous Brass is 275~m/min.}
+
+\bigskip\hrule\bigskip
+
+% Q41
+\noindent\textbf{Q41.} Using the cutting data table above, what is the $f_z$ for \textbf{Non-Ferrous Plastics} with a \textbf{16~mm end mill}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item 0.127 mm/tooth
+    \item 0.165 mm/tooth
+    \item 0.190 mm/tooth
+    \item 0.254 mm/tooth
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{From the table, for Non-Ferrous Plastics with a 16~mm end mill, $f_z = 0.165$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q42
+\noindent\textbf{Q42.} What is trochoidal milling?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A finishing operation that uses a large radial depth of cut to improve surface finish
+    \item A roughing strategy that uses a circular/looping tool path with a small radial depth of cut to reduce heat and tool wear
+    \item A drilling operation used to create large diameter holes in a single pass
+    \item A threading operation performed with a single-point tool on a lathe
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Trochoidal milling is a roughing operation that uses a circular (trochoidal) tool path with a small radial depth of cut, which reduces heat generation and tool wear while maintaining high material removal rates.}
+
+\bigskip\hrule\bigskip
+
+% Q43
+\noindent\textbf{Q43.} What is \textbf{face milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Used to rough or finish mill vertical or slanted surfaces using a ball-nose end mill
+    \item A milling operation that cuts along the axis of the cutter to create slots
+    \item A milling operation where the cutter axis is perpendicular to the workpiece surface, used to machine flat horizontal surfaces
+    \item A threading operation performed with a rotating tap on a milling machine
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Face milling uses a cutter whose axis is perpendicular to the workpiece surface to machine large, flat horizontal surfaces.}
+
+\bigskip\hrule\bigskip
+
+% Q44
+\noindent\textbf{Q44.} What is \textbf{profile milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Milling the top face of a workpiece using a large face mill
+    \item Used to rough or finish mill vertical or slanted surfaces
+    \item Creating internal cavities or pockets in a workpiece
+    \item Creating threads on the outside of a cylindrical workpiece
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Profile milling is used to rough or finish mill vertical or slanted surfaces.}
+
+\bigskip\hrule\bigskip
+
+% Q45
+\noindent\textbf{Q45.} When milling with a vise, which of the following represents \textbf{best practice} for workpiece holding?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Mill away from the fixed jaw to reduce clamping forces
+    \item Mill against the fixed jaw to ensure the workpiece is pushed into secure support
+    \item Always mill parallel to both jaws equally
+    \item The direction of milling relative to the fixed jaw does not matter
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{You should mill against the fixed jaw if possible, as this pushes the workpiece into the secure jaw rather than away from it, ensuring better workpiece holding.}
+
+\bigskip\hrule\bigskip
+
+% Q46
+\noindent\textbf{Q46.} Which of the following correctly describes the benefits of cutting fluid?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Increases cutting speed, reduces depth of cut, improves chip formation, increases spindle speed
+    \item Reduces friction and wear, improves tool life and surface finish, cools the cutting zone, flushes away chips, protects machined surfaces from corrosion
+    \item Eliminates the need for coolant, increases material removal rate, reduces the number of passes required
+    \item Reduces feed rate, increases tool wear, improves chip thickness, reduces surface finish quality
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Cutting fluid: reduces friction and wear, improves tool life and surface finish, cools the cutting zone (reducing thermal distortion), flushes away chips, and protects machined surfaces from corrosion.}
+
+\bigskip
+
+\end{document}
