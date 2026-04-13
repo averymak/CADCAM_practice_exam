@@ -1,0 +1,2493 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+
+\title{\textbf{MECH 4705 --- CAD/CAM Practice Test (Complete)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\textit{Circle the best answer for each question.}
+
+\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 1 - INTRODUCTION
+% -------------------------------------------------------
+\section*{Chapter 1: Introduction to CAD/CAM}
+
+% Q1
+\noindent\textbf{Q1.} Which of the following best describes what the design \textbf{analysis} sub-process involves?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Collecting relevant design information and conducting a feasibility study
+    \item Stress analysis, interference checking, kinematic analysis, and thermal/flow analysis
+    \item Selecting manufacturing processes and programming NC/CNC machines
+    \item Creating parametric models to allow quick changes to dimensions and constraints
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The analysis sub-process involves stress analysis, interference checking, kinematic analysis, and thermal and flow analysis, as well as design optimization and evaluation techniques such as rapid prototyping or photorealistic rendering.}
+
+\bigskip\hrule\bigskip
+
+% Q2
+\noindent\textbf{Q2.} Which tool is primarily used for design documentation in the design process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Finite element modelling software
+    \item Computer-aided drafting
+    \item Computer-aided process planning (CAPP)
+    \item Parametric solid modelling
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Computer-aided drafting is the primary tool used for design documentation. It is the final stage of the design process, and drawings are typically derived from 3D models.}
+
+\bigskip\hrule\bigskip
+
+% Q3
+\noindent\textbf{Q3.} What is the \textbf{first} step in the manufacturing process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Production
+    \item Quality control
+    \item Process planning
+    \item NC/CNC programming
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The manufacturing process begins with process planning, using drawings from the design process, and ends with the final product.}
+
+\bigskip\hrule\bigskip
+
+% Q4
+\noindent\textbf{Q4.} Which of the following correctly lists four outputs that process planning leads to?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Production plan, materials order, design of jigs and fixtures, machine programming
+    \item Production plan, quality control, shipping, machine programming
+    \item Materials order, feasibility study, design specifications, machine programming
+    \item Design of jigs and fixtures, packaging, marketing, production plan
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Process planning leads to: a production plan, materials order, design of jigs and fixtures, and machine programming.}
+
+\bigskip\hrule\bigskip
+
+% Q5
+\noindent\textbf{Q5.} What is CAPP software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Software that generates 3D solid models from 2D drawings
+    \item Software that aids in process planning, including programming NC machines; difficult to fully automate
+    \item Software used exclusively for quality control in the manufacturing process
+    \item Software that embodies computer graphics to facilitate engineering functions
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Computer-Aided Process Planning (CAPP) software aids in the process planning stage. It is difficult to automate 100\% and is available to program numerical control (NC) machines.}
+
+\bigskip\hrule\bigskip
+
+% Q6
+\noindent\textbf{Q6.} What is the purpose of CAD software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To plan, manage, and control manufacturing operations
+    \item To assist in the creation, modification, analysis, and optimization of a design
+    \item To integrate all manufacturing activities from customer needs to final product
+    \item To analyze CAD geometry and predict product behaviour in advance
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAD is the use of computer systems to assist in the creation, modification, analysis, and optimization of a design.}
+
+\bigskip\hrule\bigskip
+
+% Q7
+\noindent\textbf{Q7.} Software that embodies computer graphics and facilitates engineering functions in the design process is classified as:
+
+\begin{enumerate}[label=\Alph*.]
+    \item CAM software
+    \item CAE software
+    \item CAD software
+    \item CAPP software
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Software that embodies computer graphics and facilitates engineering functions in the design process is classified as CAD software.}
+
+\bigskip\hrule\bigskip
+
+% Q8
+\noindent\textbf{Q8.} CAD software may include which of the following?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Geometric tools to manipulate shapes, tolerance analysis, mass property calculations, finite element modelling
+    \item NC programming, process planning, group technology, material requirements planning
+    \item Kinematic analysis, thermal analysis, CFD, injection moulding analysis
+    \item Production planning, quality control, packaging design, shipping logistics
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{CAD software may include: geometric tools to manipulate shapes, tolerance analysis, mass property calculations, and finite element modelling, analysis, and visualization of results.}
+
+\bigskip\hrule\bigskip
+
+% Q9
+\noindent\textbf{Q9.} What is Computer-Aided Manufacturing (CAM) software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A computer system to analyze CAD geometry and predict product behaviour
+    \item A computer system to plan, manage, and control manufacturing operations
+    \item Software that integrates all functions from customer needs to final product
+    \item Software that embodies computer graphics to facilitate engineering functions
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAM is a computer system used to plan, manage, and control manufacturing operations. Numerical control (NC) is its most mature area.}
+
+\bigskip\hrule\bigskip
+
+% Q10
+\noindent\textbf{Q10.} What is the purpose of Material Requirements Planning (MRP)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To determine the sequence of production steps for fabricating an assembly
+    \item To organise similar parts into families based on common manufacturing features
+    \item To determine when and how much raw material needs to be purchased, and to monitor machines on the shop floor
+    \item To generate NC tool paths directly from a CAD model
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{MRP uses computers to determine when and how much raw materials and parts need to be purchased, and to monitor machines on the shop floor to ensure they receive the proper amount of raw material.}
+
+\bigskip\hrule\bigskip
+
+% Q11
+\noindent\textbf{Q11.} CAE is a computer system used to analyze:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Manufacturing process plans
+    \item CAD geometry
+    \item NC part programs
+    \item Material requirements
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CAE (Computer-Aided Engineering) is a computer system used to analyze CAD geometry. It allows engineers to see how a product behaves in advance and catch errors.}
+
+\bigskip\hrule\bigskip
+
+% Q12
+\noindent\textbf{Q12.} FEM (Finite Element Modelling) is used to analyze which of the following?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Kinematic motion, injection moulding, electronic circuits, and thermal conductivity
+    \item Stress and deformation, heat transfer, fluid flow, and magnetic field distribution
+    \item Surface finish, tool wear, chip formation, and cutting forces
+    \item Production rates, material costs, machining time, and removal rates
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{FEM is the most widely used method and is used to analyze: stress and deformation, heat transfer, fluid flow, magnetic field distribution, and other continuous field problems.}
+
+\bigskip\hrule\bigskip
+
+% Q13
+\noindent\textbf{Q13.} What is the correct sequence of steps in the basic FEM workflow?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Solve linear equations $\rightarrow$ Discretize the solid $\rightarrow$ Mesh $\rightarrow$ Approximate displacements
+    \item Discretize the solid $\rightarrow$ Mesh $\rightarrow$ Approximate displacements in each element $\rightarrow$ Formulate linear equations $\rightarrow$ Solve linear equations
+    \item Mesh $\rightarrow$ Formulate linear equations $\rightarrow$ Discretize the solid $\rightarrow$ Solve linear equations
+    \item Approximate displacements $\rightarrow$ Mesh $\rightarrow$ Formulate equations $\rightarrow$ Discretize the solid $\rightarrow$ Solve
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The correct FEM workflow is: (1) Discretize the solid, (2) Mesh the 3D solid, (3) Use a simple function to approximate displacements in each element, (4) Formulate a set of linear equations with displacements at each node as unknowns, (5) Solve linear equations.}
+
+\bigskip\hrule\bigskip
+
+% Q14
+\noindent\textbf{Q14.} What is the purpose of Computer-Integrated Manufacturing (CIM)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item To automate only the production and quality control stages of manufacturing
+    \item To use computer techniques to integrate all manufacturing activities, translating customer needs into a final product
+    \item To replace human operators entirely in the manufacturing process
+    \item To manage inventory and shipping logistics using computer systems
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CIM uses computer techniques to integrate manufacturing activities, encompassing all functions necessary to translate customer needs into a final product, including marketing, design, production, and after-sales.}
+
+\bigskip\hrule\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 2 - MILLING AND TURNING
+% -------------------------------------------------------
+\section*{Chapter 2: Milling and Turning}
+
+% Q15
+\noindent\textbf{Q15.} Which of the following is an example of a \textbf{single-point} cutting tool operation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item End milling
+    \item Drilling
+    \item Lathe turning
+    \item Face milling with inserts
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{A lathe (where the workpiece rotates) is the classic example of single-point cutting, where cutting occurs at one location. Boring and fly cutters are also single-point tools.}
+
+\bigskip\hrule\bigskip
+
+% Q16
+\noindent\textbf{Q16.} The following image shows which turning operation?
+
+\begin{center}
+    \includegraphics[width=0.25\textwidth]{boring_drilling.png}
+\end{center}
+
+\textit{Note: The left image shows the operation in question.}
+
+\begin{enumerate}[label=\Alph*.]
+    \item Threading
+    \item Knurling
+    \item Boring
+    \item Cutoff
+\end{enumerate}
+
+\textbf{Answer: C (left image) / D would be Drilling (right image)} \\
+\textit{Boring uses a single-point tool to enlarge an existing hole. Drilling uses a rotating drill bit to create a new hole.}
+
+\bigskip\hrule\bigskip
+
+% Q17
+\noindent\textbf{Q17.} Which of the following is an example of \textbf{multi-point} machining?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Lathe turning
+    \item Boring
+    \item Milling
+    \item Fly cutting
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Milling is an example of multi-point machining, where multiple cutting edges engage the workpiece simultaneously.}
+
+\bigskip\hrule\bigskip
+
+% Q18
+\noindent\textbf{Q18.} Which of the following correctly lists the six common milling operations?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Face milling, end/shoulder milling, profile milling, slot milling, slot and groove milling, thread milling and tapping
+    \item Face milling, taper milling, contour milling, slot milling, boring, thread milling
+    \item End milling, profile milling, knurling, slot milling, tapping, facing
+    \item Face milling, end milling, pocketing, trochoidal milling, drilling, chamfering
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{The six common milling operations are: (a) face milling, (b) end or shoulder milling, (c) profile milling, (d) slot milling, (e) slot and groove milling, (f) thread milling and tapping.}
+
+\bigskip\hrule\bigskip
+
+% Q19
+\noindent\textbf{Q19.} Which of the following statements correctly describes \textbf{conventional milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting edge meets workpiece at top of cut; chip width starts at maximum and decreases; better surface finish
+    \item Cutting edge meets workpiece at bottom of cut; chip width starts from zero and increases; rougher surface finish; higher tool wear
+    \item Cutting edge meets workpiece at top of cut; chip width starts from zero and increases; lower tool wear
+    \item Cutting edge meets workpiece at bottom of cut; chip width starts at maximum; used mainly in CNC machining
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In conventional milling, the cutting edge meets the workpiece at the bottom of the cut, the chip width starts from zero and increases, resulting in a rougher surface finish and higher tool wear. It is often used for roughing and pushes the machine table away (backlash).}
+
+\bigskip\hrule\bigskip
+
+% Q20
+\noindent\textbf{Q20.} Which of the following statements correctly describes \textbf{climb milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting edge meets workpiece at bottom of cut; chip starts from zero; rougher surface finish; pushes table away
+    \item Cutting edge meets workpiece at top of cut; chip starts at maximum and decreases; better surface finish; lower tool wear
+    \item Cutting edge meets workpiece at top of cut; chip starts from zero; higher tool wear; used for roughing
+    \item Cutting edge meets workpiece at bottom; chip starts at maximum; used in conventional machining for roughing
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In climb milling, the cutting edge meets the workpiece at the top of the cut, the chip starts at maximum thickness and decreases to zero, resulting in a better surface finish and lower tool wear. It is mainly used in CNC machining with zero backlash.}
+
+\bigskip\hrule\bigskip
+
+% Q21
+\noindent\textbf{Q21.} Which milling method produces a \textbf{better surface finish}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Conventional milling
+    \item Climb milling
+    \item Both produce the same surface finish
+    \item It depends on the spindle speed only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Climb milling produces a better surface finish compared to conventional milling.}
+
+\bigskip\hrule\bigskip
+
+% Q22
+\noindent\textbf{Q22.} Which milling method results in \textbf{lower tool wear}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Conventional milling
+    \item Climb milling
+    \item Both result in the same tool wear
+    \item Neither; tool wear depends only on workpiece material
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Climb milling results in lower tool wear compared to conventional milling.}
+
+\bigskip\hrule\bigskip
+
+% Q23
+\noindent\textbf{Q23.} Which of the following correctly lists the six types of drilling operations?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Core drilling, step drilling, counterboring, countersinking, reaming, centre drilling
+    \item Core drilling, tapping, counterboring, chamfering, reaming, boring
+    \item Step drilling, facing, countersinking, threading, reaming, knurling
+    \item Centre drilling, profile drilling, slot drilling, counterboring, reaming, chamfering
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{The six types of drilling operations are: core drilling, step drilling, counterboring, countersinking, reaming, and centre drilling.}
+
+\bigskip\hrule\bigskip
+
+% Q24 - Orthogonal machining diagram
+\noindent\textbf{Q24.} In the orthogonal machining diagram below, which labels are missing from positions [1] and [2]?
+
+\begin{center}
+    \includegraphics[width=0.5\textwidth]{orthogonal_machining.png}
+\end{center}
+
+\textit{In the diagram, [1] refers to the surface directly produced by the cutting action, and [2] refers to the face of the tool over which the chip slides.}
+
+\begin{enumerate}[label=\Alph*.]
+    \item [1] Flank face, [2] Rake face
+    \item [1] Shear plane, [2] Flank face
+    \item [1] Rake face, [2] Shear plane
+    \item [1] Rake face, [2] Flank face
+\end{enumerate}
+
+\textbf{Answer: D} \\
+\textit{The rake face is the surface over which the chip slides, and the flank face is the relief surface below the cutting edge.}
+
+\bigskip\hrule\bigskip
+
+% Q25
+\noindent\textbf{Q25.} In orthogonal machining, which parameters are \textbf{directly controlled} by the operator?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Chip thickness ($t_c$) and shear angle ($\phi$)
+    \item Cutting depth ($t_0$) and rake angle ($\alpha$)
+    \item Chip thickness ($t_c$) and rake angle ($\alpha$)
+    \item Cutting depth ($t_0$) and shear angle ($\phi$)
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The controlled parameters in orthogonal machining are cutting depth ($t_0$) and rake angle ($\alpha$). Chip thickness ($t_c$) is indirectly controlled and can only be measured after machining.}
+
+\bigskip\hrule\bigskip
+
+% Q26
+\noindent\textbf{Q26.} Which of the following are \textbf{factors that influence} the cutting process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tool material, workpiece material, cutting speed, cutting fluids, machine tool characteristics
+    \item Surface finish, tool wear, temperature rise, force and energy, type of chip produced
+    \item Production rate, material cost, number of passes, fixture design, spindle power
+    \item Chip thickness, shear angle, rake angle, flank angle, relief angle
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Factors that influence the cutting process (inputs) include: tool material and coatings, tool shape/finish/sharpness, workpiece material and condition, cutting speed/feed/depth of cut, cutting fluids, machine tool characteristics, and workpiece holding/fixture.}
+
+\bigskip\hrule\bigskip
+
+% Q27
+\noindent\textbf{Q27.} Which of the following are \textbf{characteristics influenced} by the cutting process?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tool material, workpiece material, cutting speed, cutting fluids
+    \item Type of chip produced, force and energy dissipated, temperature rise, tool wear, surface finish
+    \item Production rate, material cost, number of passes, fixture design
+    \item Rake angle, shear angle, chip thickness, depth of cut
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Characteristics influenced (outputs) by the cutting process include: type of chip produced, force and energy dissipated during cutting, temperature rise in the workpiece/tool/chip, tool wear and failure, and surface finish.}
+
+\bigskip\hrule\bigskip
+
+% Q28
+\noindent\textbf{Q28.} Which of the following best defines \textbf{cutting speed} ($v_c$)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The thickness of material removed by one pass of the cutter
+    \item The relative velocity of the cutter advancing along the workpiece (distance per revolution)
+    \item The relative velocity of the workpiece surface and tool cutting edge (e.g.\ m/min)
+    \item The rotational speed of the spindle in revolutions per minute
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Cutting speed is the relative velocity of the workpiece surface and the tool cutting edge, typically expressed in m/min.}
+
+\bigskip\hrule\bigskip
+
+% Q29
+\noindent\textbf{Q29.} A milling cutter with diameter $D_c = 20$~mm is used with a cutting speed of $v_c = 200$~m/min. Calculate the spindle speed $n$.
+
+\[
+n = \frac{v_c \times 1000}{\pi \times D_c}
+\]
+
+\begin{enumerate}[label=\Alph*.]
+    \item $n \approx 1592$~rev/min
+    \item $n \approx 3183$~rev/min
+    \item $n \approx 637$~rev/min
+    \item $n \approx 2546$~rev/min
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$n = \frac{200 \times 1000}{\pi \times 20} = \frac{200000}{62.83} \approx 3183$~rev/min.}
+
+\bigskip\hrule\bigskip
+
+% Q30
+\noindent\textbf{Q30.} In the milling formula $f_z = \frac{v_f}{n \times z_c}$, what does $z_c$ represent?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The axial depth of cut
+    \item The number of teeth (flutes) on the cutter
+    \item The z-axis coordinate of the cutter
+    \item The feed per revolution
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$z_c$ is the number of teeth (flutes) on the cutter.}
+
+\bigskip\hrule\bigskip
+
+% Q31
+\noindent\textbf{Q31.} A milling cutter has $z_c = 4$ teeth and a spindle speed of $n = 1000$~rev/min. The table feed speed is $v_f = 400$~mm/min. Calculate the feed per tooth $f_z$.
+
+\begin{enumerate}[label=\Alph*.]
+    \item $f_z = 0.05$~mm/tooth
+    \item $f_z = 0.10$~mm/tooth
+    \item $f_z = 0.20$~mm/tooth
+    \item $f_z = 0.40$~mm/tooth
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{$f_z = \frac{v_f}{n \times z_c} = \frac{400}{1000 \times 4} = 0.10$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q32
+\noindent\textbf{Q32.} What is $f_z$?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Feed per revolution (mm/rev)
+    \item Table feed speed (mm/min)
+    \item Feed per tooth (mm/tooth)
+    \item Axial depth of cut (mm)
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{$f_z$ is the feed per tooth, expressed in mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q33
+\noindent\textbf{Q33.} A milling operation has $a_e = 10$~mm, $a_p = 5$~mm, and $v_f = 300$~mm/min. Calculate the material removal rate $Q$.
+
+\[
+Q = \frac{a_e \times a_p \times v_f}{1000}
+\]
+
+\begin{enumerate}[label=\Alph*.]
+    \item $Q = 1.5$~cm$^3$/min
+    \item $Q = 15$~cm$^3$/min
+    \item $Q = 150$~cm$^3$/min
+    \item $Q = 0.15$~cm$^3$/min
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{$Q = \frac{10 \times 5 \times 300}{1000} = \frac{15000}{1000} = 15$~cm$^3$/min.}
+
+\bigskip
+
+\textbf{Correction:} $Q = \frac{10 \times 5 \times 300}{1000} = 15$~cm$^3$/min, so \textbf{Answer: B}.
+
+\bigskip\hrule\bigskip
+
+% Q34
+\noindent\textbf{Q34.} A milling cutter with $D_c = 50$~mm operates with $f_z = 0.1$~mm and $a_e = 10$~mm (where $a_e/D_c = 0.2 \leq 0.1$ does not apply, so use side/face milling formula). Using the formula $h_m = f_z \sqrt{\frac{a_e}{D_c}}$ (valid when $a_e/D_c \leq 0.1$), if instead $a_e = 4$~mm, calculate the average chip thickness.
+
+\begin{enumerate}[label=\Alph*.]
+    \item $h_m \approx 0.028$~mm
+    \item $h_m \approx 0.045$~mm
+    \item $h_m \approx 0.063$~mm
+    \item $h_m \approx 0.089$~mm
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{$h_m = 0.1 \times \sqrt{\frac{4}{50}} = 0.1 \times \sqrt{0.08} = 0.1 \times 0.283 \approx 0.028$~mm.}
+
+\bigskip
+
+\textbf{Correction:} $h_m = 0.1 \times \sqrt{0.08} \approx 0.028$~mm, so \textbf{Answer: A}.
+
+\bigskip\hrule\bigskip
+
+% Q35
+\noindent\textbf{Q35.} For which of the following situations would you use a \textbf{lower cutting speed}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Light cuts, softer materials, maximum production rates, hand feed operations
+    \item Heavy cuts, hard materials, abrasive materials, maximum cutter life, minimum tool wear
+    \item Non-metallic materials, frail workpiece, better finishes, higher rakes
+    \item Softer materials, light cuts, frail set-ups, better finishes
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Lower cutting speeds are used for: heavy cuts, hard materials, tough materials, abrasive materials, maximum cutter life, and minimum tool wear.}
+
+\bigskip\hrule\bigskip
+
+% Q36
+\noindent\textbf{Q36.} For which of the following situations would you use a \textbf{higher cutting speed}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Hard materials, abrasive materials, maximum cutter life, heavy cuts
+    \item Light cuts, softer materials, non-metallic, frail workpiece, maximum production rates, better finishes, hand feed operations
+    \item Frail set-ups, deep slots, hard to machine materials, fine tooth cutters
+    \item Saws and end mills, light finishing cuts, frail cutters, deep slots
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Higher cutting speeds are used for: light cuts, softer materials, non-metallic, frail workpiece or set-up, maximum production rates, better finishes, hand feed operations, and higher rakes (HSS cutters).}
+
+\bigskip\hrule\bigskip
+
+% Q37
+\noindent\textbf{Q37.} For which of the following situations would you use a \textbf{lower feed rate}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Face and slab milling, coarse tooth cutters, heavy roughing cuts, rigid set-ups
+    \item Saws/end mills/form cutters, fine tooth cutters, frail cutters, light and finishing cuts, deep slots, hard materials, frail set-ups
+    \item Rugged cutters, abrasive materials, easy to machine materials, coarse cutters
+    \item Light cuts, softer materials, hand feed operations, non-metallic materials
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Lower feed ranges are used for: saws, end mills and form cutters, fine tooth cutters, frail and small cutters, light and finishing cuts, deep slots, hard to machine materials, and frail set-ups.}
+
+\bigskip\hrule\bigskip
+
+% Q38
+\noindent\textbf{Q38.} For which of the following situations would you use a \textbf{higher feed rate}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Fine tooth cutters, light finishing cuts, deep slots, frail set-ups
+    \item Saws and end mills, hard to machine materials, frail cutters, frail set-ups
+    \item Face and slab milling, coarse tooth cutters, heavy roughing cuts, abrasive materials, easy to machine materials, rigid set-ups
+    \item Non-metallic materials, softer materials, hand feed operations, light cuts
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Higher feed ranges are used for: face and slab milling, coarse tooth cutters, rugged cutters, heavy roughing cuts, abrasive materials, easy to machine materials, and rigid set-ups.}
+
+\bigskip\hrule\bigskip
+
+% Q39 - Cutting data table questions
+\noindent\textbf{Q39.} Using the cutting data table below, what is the feed per tooth ($f_z$) for \textbf{Non-Ferrous Aluminum ($<$10\% Si)} when using a \textbf{10~mm end mill}?
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{cutting_data_table.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item 0.045 mm/tooth
+    \item 0.063 mm/tooth
+    \item 0.093 mm/tooth
+    \item 0.127 mm/tooth
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{From the table, for Non-Ferrous Aluminum $<$10\% Si with a 10~mm end mill, $f_z = 0.093$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q40
+\noindent\textbf{Q40.} Using the cutting data table above, what is the \textbf{maximum cutting speed} ($v_c$) for \textbf{Non-Ferrous Brass}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item 600 m/min
+    \item 450 m/min
+    \item 275 m/min
+    \item 300 m/min
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{From the table, the maximum cutting speed for Non-Ferrous Brass is 275~m/min.}
+
+\bigskip\hrule\bigskip
+
+% Q41
+\noindent\textbf{Q41.} Using the cutting data table above, what is the $f_z$ for \textbf{Non-Ferrous Plastics} with a \textbf{16~mm end mill}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item 0.127 mm/tooth
+    \item 0.165 mm/tooth
+    \item 0.190 mm/tooth
+    \item 0.254 mm/tooth
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{From the table, for Non-Ferrous Plastics with a 16~mm end mill, $f_z = 0.165$~mm/tooth.}
+
+\bigskip\hrule\bigskip
+
+% Q42
+\noindent\textbf{Q42.} What is trochoidal milling?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A finishing operation that uses a large radial depth of cut to improve surface finish
+    \item A roughing strategy that uses a circular/looping tool path with a small radial depth of cut to reduce heat and tool wear
+    \item A drilling operation used to create large diameter holes in a single pass
+    \item A threading operation performed with a single-point tool on a lathe
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Trochoidal milling is a roughing operation that uses a circular (trochoidal) tool path with a small radial depth of cut, which reduces heat generation and tool wear while maintaining high material removal rates.}
+
+\bigskip\hrule\bigskip
+
+% Q43
+\noindent\textbf{Q43.} What is \textbf{face milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Used to rough or finish mill vertical or slanted surfaces using a ball-nose end mill
+    \item A milling operation that cuts along the axis of the cutter to create slots
+    \item A milling operation where the cutter axis is perpendicular to the workpiece surface, used to machine flat horizontal surfaces
+    \item A threading operation performed with a rotating tap on a milling machine
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Face milling uses a cutter whose axis is perpendicular to the workpiece surface to machine large, flat horizontal surfaces.}
+
+\bigskip\hrule\bigskip
+
+% Q44
+\noindent\textbf{Q44.} What is \textbf{profile milling}?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Milling the top face of a workpiece using a large face mill
+    \item Used to rough or finish mill vertical or slanted surfaces
+    \item Creating internal cavities or pockets in a workpiece
+    \item Creating threads on the outside of a cylindrical workpiece
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Profile milling is used to rough or finish mill vertical or slanted surfaces.}
+
+\bigskip\hrule\bigskip
+
+% Q45
+\noindent\textbf{Q45.} When milling with a vise, which of the following represents \textbf{best practice} for workpiece holding?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Mill away from the fixed jaw to reduce clamping forces
+    \item Mill against the fixed jaw to ensure the workpiece is pushed into secure support
+    \item Always mill parallel to both jaws equally
+    \item The direction of milling relative to the fixed jaw does not matter
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{You should mill against the fixed jaw if possible, as this pushes the workpiece into the secure jaw rather than away from it, ensuring better workpiece holding.}
+
+\bigskip\hrule\bigskip
+
+% Q46
+\noindent\textbf{Q46.} Which of the following correctly describes the benefits of cutting fluid?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Increases cutting speed, reduces depth of cut, improves chip formation, increases spindle speed
+    \item Reduces friction and wear, improves tool life and surface finish, cools the cutting zone, flushes away chips, protects machined surfaces from corrosion
+    \item Eliminates the need for coolant, increases material removal rate, reduces the number of passes required
+    \item Reduces feed rate, increases tool wear, improves chip thickness, reduces surface finish quality
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Cutting fluid: reduces friction and wear, improves tool life and surface finish, cools the cutting zone (reducing thermal distortion), flushes away chips, and protects machined surfaces from corrosion.}
+
+\bigskip
+
+
+\newpage
+
+\maketitle
+\thispagestyle{empty}
+
+\textit{Circle the best answer for each question.}
+
+\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 3 - NUMERICAL CONTROL
+% -------------------------------------------------------
+\section*{Chapter 3: Numerical Control}
+
+% Q1
+\noindent\textbf{Q1.} What is an NC part program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A set of statements that specifies machining parameters such as feed, speed and coolant on/off
+    \item NC data required to produce a part, provided to a machine tool as a set of statements that can be interpreted by the machine control system and converted into signals that move the spindle and drives
+    \item A post-processor file that converts CL data into machine-specific G-code
+    \item A computer-aided process planning file that sequences production steps
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{An NC part program contains the NC data required to produce a part. It is a set of statements interpreted by the machine control system and converted into signals that move the spindle and drives of the machine tool.}
+
+\bigskip\hrule\bigskip
+
+% Q2
+\noindent\textbf{Q2.} Which of the following information is contained within an NC part program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Geometric information, cutting speed, feed rate, and auxiliary information such as coolant on/off and spindle direction
+    \item Boolean operations, boundary conditions, and parametric constraints
+    \item Process plans, material orders, and jig and fixture designs
+    \item APT geometry statements, motion statements, and post-processor statements only
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{An NC part program contains geometric information that moves the cutting tool with respect to the workpiece, as well as cutting speed, feed rate, and auxiliary information such as coolant on/off and spindle direction.}
+
+\bigskip\hrule\bigskip
+
+% Q3
+\noindent\textbf{Q3.} True or False: NC machine-tool systems contain a machine control unit (MCU).
+
+\begin{enumerate}[label=\Alph*.]
+    \item True
+    \item False
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{NC machine-tool systems contain a machine-control unit (MCU) and the machine tool itself.}
+
+\bigskip\hrule\bigskip
+
+% Q4
+\noindent\textbf{Q4.} What are the two components of a machine control unit (MCU)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A data processing unit (DPU) and a computer processing unit (CPU)
+    \item A computer processing unit (CPU) and a logic interface unit (LIU)
+    \item A data processing unit (DPU) and a control loops unit (CLU)
+    \item A control loops unit (CLU) and a data processing unit (DPU) --- same as C
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The MCU is divided into the data processing unit (DPU) and the control loops unit (CLU).}
+
+\bigskip\hrule\bigskip
+
+% Q5
+\noindent\textbf{Q5.} In the data processing unit, data that was previously read from punch tapes is now provided through:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Magnetic tape drives
+    \item Serial port or Ethernet port
+    \item USB flash drives only
+    \item Optical disc readers
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Data was previously read from punch tapes but is now provided through a serial port or Ethernet port.}
+
+\bigskip\hrule\bigskip
+
+% Q6
+\noindent\textbf{Q6.} Which of the following are components of the data processing unit (DPU)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Interpolator, position-control-loop hardware, velocity-control loops, and auxiliary function control
+    \item Data-input devices, data-reading circuits and parity-check logic, decoding circuits, graphical user interface and editor
+    \item Lead screws, ball screws, servo motors, and position transducers
+    \item Process plan, materials order, jig design, and machine programming
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The DPU consists of: data-input devices (RS-232 or Ethernet port), data-reading circuits and parity-check logic, decoding circuits for describing data among controller axes, and a graphical user interface and editor. All these tasks are now typically handled by a single microprocessor.}
+
+\bigskip\hrule\bigskip
+
+% Q7
+\noindent\textbf{Q7.} Which of the following best describes the relationship between the DPU and the CLU?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The CLU processes the coded data from the NC part program and sends it to the DPU
+    \item The DPU provides position information of each axis, direction of motion feed, and auxiliary-function control signals to the CLU
+    \item The DPU and CLU operate independently and do not exchange information
+    \item The CLU converts G-code into APT language and passes it to the DPU
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The DPU provides position information of each axis, the direction of motion feed, and any auxiliary-function control signals to the CLU.}
+
+\bigskip\hrule\bigskip
+
+% Q8
+\noindent\textbf{Q8.} Which of the following correctly lists components of the control loops unit (CLU)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Data-input devices, parity-check logic, decoding circuits, and a graphical user interface
+    \item Interpolation of machine-motion commands, position-control-loop hardware, velocity-control loops, acceleration/deceleration circuits, and auxiliary function control
+    \item Lead screws, servo motors, position transducers, and tachometers
+    \item Process planning software, CAPP modules, and NC programming interfaces
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The CLU consists of: interpolation of machine-motion commands between data points, position-control-loop hardware for all axes, velocity-control loops, acceleration/deceleration and backlash take-up circuits, and auxiliary function control (coolant on/off, gear changes, spindle on/off).}
+
+\bigskip\hrule\bigskip
+
+% Q9
+\noindent\textbf{Q9.} Which of the following can be used to classify NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Motion control, control loops, power drives, and positioning systems
+    \item Accuracy, precision, spindle power, and workspace dimensions
+    \item Cutting speed, feed rate, depth of cut, and tool material
+    \item DPU type, CLU type, servo motor type, and lead screw type
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{NC machines can be classified according to: (1) motion control (PTP or contouring), (2) control loops (open or closed loop), (3) power drives (hydraulic, electric, or pneumatic), and (4) positioning systems (incremental or absolute).}
+
+\bigskip\hrule\bigskip
+
+% Q10
+\noindent\textbf{Q10.} Which of the following statements correctly describes a point-to-point (PTP) motion control system?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Controls 2 or more axes simultaneously and defines both the destination and the path to reach it
+    \item Moves the machine table or spindle to a specific position; the path taken is not defined by the programmer and movement is made as rapid as possible
+    \item Requires two driving motors to run simultaneously at two different speeds
+    \item Controls the travel rate in two directions proportional to the distance moved (linear interpolation)
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{PTP moves the machine table or spindle to a specific position so that the machine operation can be performed. The path taken to reach the position is not defined by the programmer and movement is non-machining and made as rapid as possible.}
+
+\bigskip\hrule\bigskip
+
+% Q11
+\noindent\textbf{Q11.} PTP-NC machines are able to perform simple milling operations when:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Linked to coolant control loops
+    \item Equipped with a feed-control mechanism
+    \item Linked to the MCU directly
+    \item Never --- PTP machines cannot perform milling
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{PTP-NC machines are able to perform simple milling operations when equipped with a feed-control mechanism. Usually only straight lines parallel to the machine axes can be accurately controlled.}
+
+\bigskip\hrule\bigskip
+
+% Q12
+\noindent\textbf{Q12.} Which of the following best describes a continuous (contouring) motion control system?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Moves the machine to a specific position as rapidly as possible without defining the path
+    \item Controls 2 or more axes simultaneously, defines both the destination and the path, and uses linear interpolation to control travel rate proportional to the distance moved
+    \item Uses stepping motors and open-loop control for precise positioning
+    \item Performs only straight-line cuts parallel to the machine axes
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Continuous control machines control 2 or more axes simultaneously, controlling not only the destination but also the path. Control of travel rate in two or more directions proportional to the distance moved is called linear interpolation.}
+
+\bigskip\hrule\bigskip
+
+% Q13
+\noindent\textbf{Q13.} Given $\Delta_x = 3$~mm, $\Delta_y = 4$~mm, and $V_f = 100$~mm/min, calculate the velocity component $V_x$.
+
+\[
+V_x = \frac{\Delta_x}{\sqrt{\Delta_x^2 + \Delta_y^2}} \cdot V_f
+\]
+
+\begin{enumerate}[label=\Alph*.]
+    \item $V_x = 60$~mm/min
+    \item $V_x = 75$~mm/min
+    \item $V_x = 80$~mm/min
+    \item $V_x = 50$~mm/min
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{$V_x = \frac{3}{\sqrt{3^2 + 4^2}} \times 100 = \frac{3}{5} \times 100 = 60$~mm/min.}
+
+\bigskip\hrule\bigskip
+
+% Q14
+\noindent\textbf{Q14.} If an NC system has position feedback, it is a \_\_\_ loop system.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Open
+    \item Closed
+    \item Semi-closed
+    \item Hybrid
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{If the NC system has position feedback it is a closed loop system; if not, it is an open loop system.}
+
+\bigskip\hrule\bigskip
+
+% Q15
+\noindent\textbf{Q15.} Which of the following are benefits of a closed loop system?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Lower cost, simpler construction, and uses stepping motors
+    \item Higher position accuracy; used in most NC machines where high accuracy and precision are required; controls servo motors; position transducers return current table position
+    \item Easier to maintain; no feedback required; suitable for all applications
+    \item Eliminates thermal errors and lead-screw backlash completely
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Closed loop systems provide higher position accuracy. Most NC machines use closed loop systems since high accuracy and precision is required. They control servo motors and use position transducers to return the current table position.}
+
+\bigskip\hrule\bigskip
+
+% Q16
+\noindent\textbf{Q16.} Open loop NC machines commonly use \_\_\_ drives.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Hydraulic
+    \item Servo motor
+    \item Stepping motor
+    \item Pneumatic
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Open-loop NC machines normally use stepping-motor drives. The stepping motor is controlled by a digital signal and each pulse turns the motor a small fixed angle (usually 1.8° or 0.9°).}
+
+\bigskip\hrule\bigskip
+
+% Q17
+\noindent\textbf{Q17.} Most modern NC machines use DC or AC \_\_\_ motors to drive the axes and spindle.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Stepping
+    \item Hydraulic
+    \item Servo
+    \item Pneumatic
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Most modern NC machines use DC or AC servo motors to drive the axes and spindle. Servo motors are low cost, small size, and easy to control.}
+
+\bigskip\hrule\bigskip
+
+% Q18
+\noindent\textbf{Q18.} What is the advantage of hydraulic drives in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Low cost and easy maintenance
+    \item Larger power/size ratio --- for the same size, hydraulic drives can move much larger loads at greater acceleration
+    \item Easier to control than servo motors
+    \item Suitable for precise continuous positioning
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Hydraulic drives have a larger power/size ratio. For the same size, DC motor hydraulic drives can move much larger loads at greater acceleration compared to electric servo motors.}
+
+\bigskip\hrule\bigskip
+
+% Q19
+\noindent\textbf{Q19.} Which of the following are difficulties associated with using hydraulic drives in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Low power output, high cost, and inability to move large loads
+    \item Difficult maintenance, increased noise, and bulky off-machine power supply
+    \item Inability to control speed accurately and poor acceleration
+    \item Incompatibility with CNC controllers and limited axis control
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Difficult maintenance, increased noise, and a bulky off-machine power supply limit the use of hydraulic drives in NC machines.}
+
+\bigskip\hrule\bigskip
+
+% Q20
+\noindent\textbf{Q20.} Why are pneumatic drives rarely used for NC positioning?
+
+\begin{enumerate}[label=\Alph*.]
+    \item They are too expensive to maintain
+    \item They are difficult to use with servo motors
+    \item It is difficult to maintain precise continuous motion and position
+    \item They cannot generate enough force for machining operations
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Pneumatic drives are rarely used for NC positioning because it is difficult to maintain precise continuous motion and position.}
+
+\bigskip\hrule\bigskip
+
+% Q21
+\noindent\textbf{Q21.} What is the application of pneumatic drives in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Primary axis motion for high-speed machining
+    \item Auxiliary devices such as tool change, clamping, or part change
+    \item Spindle drive for drilling operations
+    \item Feed rate control for finishing cuts
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Pneumatic drives are used for auxiliary devices such as tool change, clamping, or part change --- not for NC positioning.}
+
+\bigskip\hrule\bigskip
+
+% Q22
+\noindent\textbf{Q22.} Which type of NC positioning system allows resetting of the coordinate origin?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Incremental positioning systems
+    \item Closed-loop positioning systems
+    \item Absolute positioning systems (floating-zero machines)
+    \item Open-loop positioning systems
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Absolute-positioning-system NC machines allow resetting the coordinate origin. These are called floating-zero machines and allow the user to set the machine origin to the part origin.}
+
+\bigskip\hrule\bigskip
+
+% Q23 --- NC system diagram
+\noindent\textbf{Q23.} In the NC system diagram below, which component returns the current table position to the controller?
+
+\begin{center}
+    \includegraphics[width=0.7\textwidth]{nc_system_diagram.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tachometer
+    \item Gear box
+    \item Position transducer
+    \item Servo-drive
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The position transducer returns the current table position to the controller, enabling closed-loop position feedback.}
+
+\bigskip\hrule\bigskip
+
+% Q24
+\noindent\textbf{Q24.} In the NC system diagram above, which component converts rotational motion into linear motion?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tachometer
+    \item Leadscrew
+    \item Servo-drive
+    \item Gear box
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The leadscrew and nut mechanism converts rotational motion from the motor into linear motion of the machine table.}
+
+\bigskip\hrule\bigskip
+
+% Q25
+\noindent\textbf{Q25.} An NC machine is usually rated by which of the following factors?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting speed, feed rate, depth of cut, and tool material
+    \item Accuracy, precision, spindle and axis-motor horsepower, number of controlled axes, workspace dimensions, and controller features
+    \item DPU type, CLU type, servo motor brand, and leadscrew pitch
+    \item Number of tools, coolant capacity, pallet size, and table load
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{An NC machine is usually rated by: accuracy, precision, spindle and axis-motor horsepower, number of controlled axes, dimension of the workspace, and features of the machine and controller.}
+
+\bigskip\hrule\bigskip
+
+% Q26
+\noindent\textbf{Q26.} NC machine accuracy results from a combination of which of the following?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tool material, workpiece hardness, cutting speed, and feed rate
+    \item Control instrumentation resolution (BLU), hardware inaccuracies, tool deflection, and thermal error
+    \item Spindle runout only
+    \item Lead-screw backlash and component tolerances only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{NC machine accuracy results from a combination of: control instrumentation resolution (BLU), hardware inaccuracies (component tolerances, spindle runout, lead-screw backlash), tool deflection, and thermal error.}
+
+\bigskip\hrule\bigskip
+
+% Q27
+\noindent\textbf{Q27.} Which of the following causes hardware inaccuracies in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Thermal expansion and tool deflection
+    \item Component tolerances, inaccuracy of machine elements, machine tool assembly errors, spindle runout, and lead-screw backlash
+    \item Incorrect G-code programming and operator error
+    \item Cutting fluid contamination and chip interference
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Hardware inaccuracies are caused by physical machine errors including: component tolerances, inaccuracy of machine elements, machine tool assembly errors, spindle runout, and lead-screw backlash.}
+
+\bigskip\hrule\bigskip
+
+% Q28
+\noindent\textbf{Q28.} What are the sources of thermal error in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Spindle runout, lead-screw backlash, and component tolerances
+    \item Motor operation, the cutting process, and friction in machine ways and bearings
+    \item Tool deflection, chip formation, and cutting fluid temperature
+    \item Ambient temperature, humidity, and air pressure
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Sources of thermal error include: motor operation, the cutting process, and friction in the machine ways and bearings.}
+
+\bigskip\hrule\bigskip
+
+% Q29
+\noindent\textbf{Q29.} The magnitude of tool deflection is a function of:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cutting speed and feed rate
+    \item Tool rigidity and cutting force
+    \item Workpiece material and tool material
+    \item Spindle speed and depth of cut
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The magnitude of tool deflection is a function of tool rigidity and cutting force. It produces dimensional errors and chatter marks on the finished part.}
+
+\bigskip\hrule\bigskip
+
+% Q30
+\noindent\textbf{Q30.} Which of the following are methods used to control thermal errors in NC machines?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Using cutting fluid, locating drive motors away from the centre of the machine, reducing friction in ways and bearings, and using a controlled environment for precision machining
+    \item Increasing spindle speed, reducing depth of cut, and using coolant only
+    \item Replacing lead screws with ball screws, using servo motors, and adding position transducers
+    \item Thermal sensors, closed-loop control, and hydraulic cooling systems only
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Methods to control thermal errors: using cutting fluid, locating drive motors away from the machine centre, reducing friction in ways and bearings, and using a controlled environment for precision machining.}
+
+\bigskip\hrule\bigskip
+
+% Q31
+\noindent\textbf{Q31.} The number of \_\_\_ determines the complexity of parts that can be machined on a CNC machine.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tools in the tool changer
+    \item Controlled axes
+    \item Spindle speeds available
+    \item Coolant nozzles
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The number of axes determines the complexity of the parts that can be machined. A three-axis machine is sufficient for most applications; parts for aerospace and medical applications may require more axes.}
+
+\bigskip\hrule\bigskip
+
+% Q32
+\noindent\textbf{Q32.} A CNC machine has 5 axes but only 3 can be controlled simultaneously. What kind of machine is this?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A 5-axis machine
+    \item A 3-axis machine
+    \item A 2.5-axis machine
+    \item An 8-axis machine
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CNC machines are classified according to the number of axes that can be controlled simultaneously. Since only 3 axes can be controlled simultaneously, this is a 3-axis machine.}
+
+\bigskip\hrule\bigskip
+
+% Q33
+\noindent\textbf{Q33.} What is the first step in creating an NC part program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Define the tool path
+    \item Select the cutting speed and feed rate
+    \item Define the coordinate system
+    \item Write the G-code blocks
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The first thing in NC part programming is to define the coordinate system. The programmer's coordinate system must be identical to the machine tool coordinate system, using a right-handed Cartesian coordinate system.}
+
+\bigskip\hrule\bigskip
+
+% Q34
+\noindent\textbf{Q34.} On a machine where the workpiece is rotating, the z-axis is \_\_\_ to the spindle axis and the x-axis is \_\_\_ to the direction of tool movement.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Perpendicular, perpendicular
+    \item Parallel, parallel
+    \item Perpendicular, parallel
+    \item Parallel, perpendicular
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{On a machine where the workpiece is rotating: the z-axis is parallel to the spindle axis (positive direction moves the cutting tool away from the workpiece), and the x-axis is in the direction of tool movement (positive direction moves the tool away from the workpiece).}
+
+\bigskip\hrule\bigskip
+
+% Q35
+\noindent\textbf{Q35.} On a machine where the tool is rotating, the z-axis is parallel to the:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Workpiece axis
+    \item Table surface
+    \item Tool axis
+    \item X-axis
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{On machines where the tool is rotating, the z-axis is parallel to the tool axis, with the positive direction moving the cutting tool away from the workpiece.}
+
+\bigskip\hrule\bigskip
+
+% Q36
+\noindent\textbf{Q36.} What is the difference between fixed sequential format and block address format in NC part programming?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Fixed sequential requires each block to be the same length with the same number of characters, even if unchanged; block address format eliminates redundant information and only requires changed values
+    \item Fixed sequential allows omitting unchanged words; block address format requires all words in every block
+    \item Block address format uses TAB characters between words; fixed sequential uses commas
+    \item There is no practical difference between the two formats
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Fixed sequential format requires each NC block to be the same length with the same number of characters --- even unchanged words must be filled in. Block address format eliminates the need for specifying redundant information; only values that change need to be specified in subsequent blocks.}
+
+\bigskip\hrule\bigskip
+
+% Q37
+\noindent\textbf{Q37.} What is used to take a CL-data file and generate machine control data (G-code) for a particular machine?
+
+\begin{enumerate}[label=\Alph*.]
+    \item APT compiler
+    \item Post-processor
+    \item DPU
+    \item CAPP software
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{A post-processor takes the CL data file and generates machine control data (G-code) for a particular machine. Post-processors are customized programs dedicated to particular machine tool-controller combinations.}
+
+\bigskip\hrule\bigskip
+
+% Q38
+\noindent\textbf{Q38.} Which of the following correctly lists the five types of statements in an APT program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Identification, geometry, motion, post-processor, and auxiliary statements
+    \item Geometry, motion, coolant, speed, and tool statements
+    \item FROM, GOTO, GODLTA, MACHIN, and CUTTER statements
+    \item Point, line, circle, plane, and surface statements
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{An APT program is composed of five types of statements: identification statements, geometry statements, motion statements, post-processor statements, and auxiliary statements.}
+
+\bigskip\hrule\bigskip
+
+% Q39
+\noindent\textbf{Q39.} What is the function of the post-processor statement in an APT program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Define part geometry relevant to machining operations
+    \item Specify the part name and the specific post-processor to be used
+    \item Specify machining parameters such as feed, speed and coolant on/off that are passed unchanged to the CL data file
+    \item Define the motion of the cutting tool with respect to the part geometry
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Post-processor statements specify machining parameters such as feed, speed, and coolant on/off. These are passed unchanged to the CL data file.}
+
+\bigskip\hrule\bigskip
+
+% Q40 --- APT statement identification
+\noindent\textbf{Q40.} What does the following APT statement define?
+
+\begin{center}
+    \includegraphics[width=0.6\textwidth]{apt_point.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item A point at the intersection of line L1 and circle C1 with the larger Y value
+    \item A point at the centre of circle C1
+    \item A point at the intersection of two lines
+    \item A point defined by X, Y, Z coordinates
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{\texttt{P4=POINT/YLARGE, INTOF, L1, C1} defines a point at the intersection of line L1 and circle C1, selecting the one with the larger Y coordinate.}
+
+\bigskip\hrule\bigskip
+
+% Q41
+\noindent\textbf{Q41.} What does the following APT statement define?
+
+\begin{center}
+    \includegraphics[width=0.7\textwidth]{apt_line.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item A line passing through P1 and parallel to C1
+    \item A line passing through P1 and tangent to the left-hand side of C1 when viewed from P1
+    \item A line passing through P1 and perpendicular to C1
+    \item A line tangent to both C1 and C2
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{\texttt{L5=LINE/P1, LEFT, TANTO, C1} defines a line passing through P1 and tangent to the left-hand side of C1 when viewed from P1.}
+
+\bigskip\hrule\bigskip
+
+% Q42
+\noindent\textbf{Q42.} What does the following APT statement define?
+
+\begin{center}
+    \includegraphics[width=0.6\textwidth]{apt_circle1.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item A circle centred at P1 with a specified radius
+    \item A circle passing through three points
+    \item A circle centred at P1 and tangent to line L0
+    \item A circle concentric with another circle
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{\texttt{C3=CIRCLE/CENTRE, P1, TANTO, L0} defines a circle centred at P1 and tangent to line L0.}
+
+\bigskip\hrule\bigskip
+
+% Q43
+\noindent\textbf{Q43.} What does the following APT statement define?
+
+\begin{center}
+    \includegraphics[width=0.7\textwidth]{apt_circle2.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item A circle centred at P1 tangent to a line
+    \item A circle passing through three points P1, P2, and P3
+    \item A circle with centre P1 and radius P2
+    \item A circle concentric with another circle passing through P3
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{\texttt{C4=CIRCLE/P1, P2, P3} defines a circle passing through three points P1, P2, and P3.}
+
+\bigskip\hrule\bigskip
+
+% Q44
+\noindent\textbf{Q44.} What does the following APT statement define?
+
+\begin{center}
+    \includegraphics[width=0.7\textwidth]{apt_plane.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item A plane parallel to an existing plane passing through P1
+    \item A plane defined by three points P1, P2, and P3
+    \item A plane perpendicular to line P1P2 at point P3
+    \item A plane at a specified distance from the origin
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{\texttt{PL1=PLANE/P1, P2, P3} defines a plane through three points P1, P2, and P3.}
+
+\bigskip\hrule\bigskip
+
+% Q45
+\noindent\textbf{Q45.} What is the function of the FROM statement in an APT program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Moves the tool rapidly along a straight line from the present position to a point
+    \item Specifies the first motion statement --- the initial location from which motion starts
+    \item Moves the tool an incremental distance specified by $\Delta x$, $\Delta y$, $\Delta z$
+    \item Specifies the part surface, drive surface, and check surface for contouring
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The FROM statement is the first motion statement and specifies the initial location from which motion starts.}
+
+\bigskip\hrule\bigskip
+
+% Q46
+\noindent\textbf{Q46.} What is the function of the GOTO statement in an APT program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Specifies the initial location from which motion starts
+    \item Moves the tool the incremental distance specified by $\Delta x$, $\Delta y$, $\Delta z$
+    \item Moves the tool rapidly along a straight line from the present position to a specified point location
+    \item Specifies the coolant on/off and spindle speed
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The GOTO statement moves the tool rapidly along a straight line from the present position to the specified point location.}
+
+\bigskip\hrule\bigskip
+
+% Q47
+\noindent\textbf{Q47.} What is the function of the GODLTA statement in an APT program?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Moves the tool to an absolute coordinate position
+    \item Moves the tool the incremental distance specified by $\Delta x$, $\Delta y$, $\Delta z$ --- useful in drilling operations
+    \item Specifies the initial location from which motion starts
+    \item Moves the tool along a contouring path defined by part, drive, and check surfaces
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The GODLTA statement moves the tool the incremental distance specified by $\Delta x$, $\Delta y$, $\Delta z$. It is particularly useful in drilling operations.}
+
+\bigskip\hrule\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 4 - COMPUTER-AIDED DRAFTING
+% -------------------------------------------------------
+\section*{Chapter 4: Computer-aided Drafting Systems}
+
+% Q48
+\noindent\textbf{Q48.} The diagram below shows which type of orthographic projection?
+
+\begin{center}
+    \includegraphics[width=0.4\textwidth]{first_angle_projection.png}
+\end{center}
+
+\begin{enumerate}[label=\Alph*.]
+    \item Third angle projection (American)
+    \item Perspective projection
+    \item First angle projection (European)
+    \item Isometric projection
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The diagram shows first angle projection (European projection), where the cone shape appears to the left and the circular end view appears to the right.}
+
+\bigskip\hrule\bigskip
+
+% Q49
+\noindent\textbf{Q49.} How do tolerances affect the cost of a part?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Tighter (more exact) tolerances reduce cost because less material is wasted
+    \item Tighter (more exact) tolerances increase cost because more precise manufacturing is required
+    \item Tolerances have no effect on manufacturing cost
+    \item Looser tolerances always increase cost due to increased scrap rates
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The higher (more exact) the tolerance, the more expensive it is to make the part. Designers should only assign tolerances to important dimensions that directly affect design functionality.}
+
+\bigskip\hrule\bigskip
+
+% Q50
+\noindent\textbf{Q50.} Under ISO 286, which IT grade should be used for a measuring tool?
+
+\begin{enumerate}[label=\Alph*.]
+    \item IT 15
+    \item IT 8
+    \item IT 5
+    \item IT 2
+\end{enumerate}
+
+\textbf{Answer: D} \\
+\textit{Under ISO 286, IT grade 2 is used for measuring tools. Lower IT grades correspond to tighter tolerances and higher precision.}
+
+\bigskip\hrule\bigskip
+
+% Q51
+\noindent\textbf{Q51.} Which of the following are valid methods of line construction in CAD drafting?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Centre and radius, 3-points, tangent-tangent-radius, concentric
+    \item 2-points, parallel, perpendicular, and tangent
+    \item 3-tangents, centre and ends, and concentric
+    \item Chamfer and fillet only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Methods of line construction include: 2-points, parallel, perpendicular, and tangent. The other options describe methods of circle or arc construction.}
+
+\bigskip\hrule\bigskip
+
+% Q52
+\noindent\textbf{Q52.} Which of the following is an example of a primitive in CAD drafting?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Chamfer
+    \item Trim
+    \item Rectangle
+    \item Extend
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Primitives are basic geometric shapes such as rectangles, circles, ellipses, and polygons. Chamfer, trim, and extend are drawing editing/modification functions, not primitives.}
+
+\bigskip\hrule\bigskip
+
+% Q53
+\noindent\textbf{Q53.} What are the four methods of arc construction?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Centre and radius, centre and diameter, 3-points, concentric
+    \item 3-points, 3-tangents, centre and ends, concentric
+    \item 2-points, parallel, perpendicular, tangent
+    \item Chamfer, fillet, trim, extend
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The four methods of arc construction are: 3-points, 3-tangents, centre and ends, and concentric.}
+
+\bigskip\hrule\bigskip
+
+% Q54
+\noindent\textbf{Q54.} Which of the following are valid methods of circle construction?
+
+\begin{enumerate}[label=\Alph*.]
+    \item 3-points, 3-tangents, centre and ends, concentric
+    \item Centre and radius, centre and diameter, 3-points, tangent-tangent-radius, concentric
+    \item 2-points, parallel, perpendicular, and tangent
+    \item Chamfer, fillet, trim, and extend
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Methods of circle construction include: centre and radius, centre and diameter, 3-points, tangent-tangent-radius, and concentric.}
+
+\bigskip\hrule\bigskip
+
+% Q55
+\noindent\textbf{Q55.} Which of the following is a drawing file format used in CAD systems?
+
+\begin{enumerate}[label=\Alph*.]
+    \item STL
+    \item IGES
+    \item PDF
+    \item CSV
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{IGES (Initial Graphics Exchange Specification, ANSI Y14.26M) is a standard drawing file format used in CAD systems. DXF (AutoCAD Drawing Exchange Format) is another common format.}
+
+\bigskip\hrule\bigskip
+
+% Q56
+\noindent\textbf{Q56.} What does DXF stand for?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Design Exchange Format
+    \item Drawing Extension File
+    \item AutoCAD Drawing Exchange Format
+    \item Digital Cross-platform Format
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{DXF stands for AutoCAD Drawing Exchange Format. It is a standard file format developed by Autodesk for data interoperability between CAD programs.}
+
+\bigskip\hrule\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 5 - GEOMETRIC MODELLING SYSTEMS
+% -------------------------------------------------------
+\section*{Chapter 5: Geometric Modelling Systems}
+
+% Q57
+\noindent\textbf{Q57.} Which of the following are included in the simple mathematical description of a wireframe model? (select all that apply)
+
+\begin{enumerate}[label=\Alph*.]
+    \item Surface connectivity information and inside/outside boundary data
+    \item List of curve equations, coordinates of points, and connectivity information (end points of curves and which curves are adjacent)
+    \item Volume information and mass properties
+    \item Surface and curve equations for curved faces
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The simple mathematical description of a wireframe model includes: a list of curve equations, coordinates of points, and connectivity information (identifying end points of curves and which curves are adjacent to each other and at which point).}
+
+\bigskip\hrule\bigskip
+
+% Q58
+\noindent\textbf{Q58.} Which of the following operations are impossible for a wireframe model?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Displaying the model as a wireframe on screen
+    \item Calculating mass properties, deriving tool-paths, and generating finite element meshes
+    \item Storing curve equations and point coordinates
+    \item Representing edges of a 3D object
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{It is impossible for a wireframe model to: calculate mass properties, derive tool-paths, or generate finite element meshes. This is because a wireframe model has no information about inside and outside boundary surfaces.}
+
+\bigskip\hrule\bigskip
+
+% Q59
+\noindent\textbf{Q59.} A surface model has a mathematical description that includes the wireframe description but also includes \_\_\_.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Volume information and mass properties
+    \item Surface connectivity (how surfaces are joined and which surfaces are adjacent)
+    \item Inside/outside boundary determination
+    \item Boolean operation history
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In addition to the wireframe description, a surface model includes surface information --- specifically surface connectivity: how surfaces are joined and which surfaces are adjacent to each other.}
+
+\bigskip\hrule\bigskip
+
+% Q60
+\noindent\textbf{Q60.} Which of the following are uses of a surface model?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Calculating mass properties and generating finite element meshes
+    \item Visual model for aesthetic evaluation, and generating NC tool paths
+    \item Determining inside/outside boundaries and performing Boolean operations
+    \item Storing process plans and manufacturing sequences
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Surface models are used for: (1) visual modelling --- to evaluate the model aesthetically (mathematical description required), and (2) to generate NC tool paths.}
+
+\bigskip\hrule\bigskip
+
+% Q61
+\noindent\textbf{Q61.} Which of the following is an example of a surface modelling software?
+
+\begin{enumerate}[label=\Alph*.]
+    \item SolidWorks
+    \item MasterCAM
+    \item Blender
+    \item ANSYS
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Blender (along with Maya and 3ds Max) is an example of surface modelling visualization software. SolidWorks is a solid modelling/CAE system, MasterCAM is a CAM system, and ANSYS is a CAE system.}
+
+\bigskip\hrule\bigskip
+
+% Q62
+\noindent\textbf{Q62.} An STereoLithography (STL) file represents solid CAD models with \_\_\_ surfaces.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Quadrilateral
+    \item NURBS
+    \item Triangular
+    \item Bezier
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{STL files represent solid CAD models with triangular surfaces. STL is extensively used in additive manufacturing and 3D scanning.}
+
+\bigskip\hrule\bigskip
+
+% Q63
+\noindent\textbf{Q63.} True or False: In a solid model, surfaces and curves are permitted regardless of whether they form a closed volume.
+
+\begin{enumerate}[label=\Alph*.]
+    \item True
+    \item False
+\end{enumerate}
+
+\textbf{Answer: B (False)} \\
+\textit{In solid modelling, surfaces and curves are NOT allowed if they cannot form a closed volume. The model must have a closed volume.}
+
+\bigskip\hrule\bigskip
+
+% Q64
+\noindent\textbf{Q64.} Which of the following are applications of solid models?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Visual evaluation of aesthetics and generating NC tool paths only
+    \item Generating finite element meshes and automatically generating NC tool paths (any information related to the solid can be derived)
+    \item Storing process plans and manufacturing sequences
+    \item Creating 2D engineering drawings for conventional manufacturing
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{With solid models, any information related to the solid can be derived. Operations are performed on the volume. Applications include: generating finite element meshes and automatically generating NC tool paths.}
+
+\bigskip\hrule\bigskip
+
+% Q65
+\noindent\textbf{Q65.} What is a drawback of solid modelling systems?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cannot represent curved surfaces
+    \item Requires a large amount of input data to generate a solid model
+    \item Cannot perform Boolean operations
+    \item Does not support parametric modelling
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{A drawback of solid modelling is that it requires a large amount of input data to generate a solid model.}
+
+\bigskip\hrule\bigskip
+
+% Q66
+\noindent\textbf{Q66.} Which of the following correctly lists the five classifications of modelling functions?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Primitive creation, solid creation by moving surface, modifying an existing solid, boundary modelling, and feature-based modelling
+    \item Boolean operations, extrusion, revolve, sweep, and skinning
+    \item CSG, B-Rep, voxel, octree, and cell representation
+    \item Wireframe, surface, solid, parametric, and assembly modelling
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Modelling functions are classified into 5 groups: (1) primitive creation with Boolean operations, (2) solid creation by moving surface, (3) modifying an existing solid, (4) boundary modelling, and (5) feature-based modelling.}
+
+\bigskip\hrule\bigskip
+
+% Q67
+\noindent\textbf{Q67.} A revolve function is an example of \_\_\_.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Primitive creation
+    \item Solid creation by moving surface
+    \item Modifying an existing solid
+    \item Feature-based modelling
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{A revolve function is an example of solid creation by moving surface. Other examples include extrusion, parametric modelling, skinning, and sweep functions.}
+
+\bigskip\hrule\bigskip
+
+% Q68
+\noindent\textbf{Q68.} Which of the following are the three common Boolean operations using primitive creation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Extrude, revolve, and sweep
+    \item Union, difference, and intersect
+    \item Fillet, chamfer, and lifting
+    \item Add hole, add thread, and add rib
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The three common Boolean operations are: union, difference, and intersect. These are used to combine primitives and other solids.}
+
+\bigskip\hrule\bigskip
+
+% Q69
+\noindent\textbf{Q69.} Which of the following is an example of modifying an existing solid?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Extrusion
+    \item Revolve
+    \item Fillet
+    \item Union
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Fillet (along with chamfer and lifting/extrusion of surfaces on a solid) are examples of modifying an existing solid. Extrusion and revolve are solid creation by moving surface; union is a Boolean operation.}
+
+\bigskip\hrule\bigskip
+
+% Q70
+\noindent\textbf{Q70.} Constructive solid geometry (CSG), boundary representation (B-Rep), and decomposition models are examples of:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Modelling functions
+    \item Surface modelling techniques
+    \item Data structures required to store mathematical descriptions of solid models
+    \item Wireframe model types
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{CSG, B-Rep, and decomposition models are data structures classified according to the entities they store, used to represent the mathematical description of solid models created with modelling functions.}
+
+\bigskip\hrule\bigskip
+
+% Q71
+\noindent\textbf{Q71.} Constructive solid geometry (CSG) representation:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Stores the boundary information of a solid as shells, faces, loops, edges, and vertices
+    \item Stores the history of applied Boolean operations on primitives in a CSG tree
+    \item Represents a solid as an aggregate of simple solids such as cubes
+    \item Stores a complete mathematical description including inside/outside volume information
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{CSG representation stores the history of applied Boolean operations on primitives in a CSG tree.}
+
+\bigskip\hrule\bigskip
+
+% Q72
+\noindent\textbf{Q72.} Which of the following are advantages of CSG representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Simple and compact data structure, easy data management, solid is always valid, can be converted to B-Rep, and parametric modelling is easily realized
+    \item Supports local modification functions such as rounding and surface lifting
+    \item Computationally simple to derive boundary surfaces and edges
+    \item Allows any combination of modelling operations including non-Boolean operations
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Advantages of CSG: simple and compact data structure, easy data management, solid stored in CSG tree is always valid, CSG can always be converted to B-Rep, and parametric modelling can be realized easily by changing parameter values of associated primitives.}
+
+\bigskip\hrule\bigskip
+
+% Q73
+\noindent\textbf{Q73.} Which of the following are disadvantages of CSG representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Only Boolean operations are allowed (restricting shapes), local modifications like rounding cannot be used, and computationally challenging to derive boundary surfaces and edges
+    \item Data management is difficult and the solid is not always valid
+    \item Cannot be converted to B-Rep and does not support parametric modelling
+    \item Requires large amounts of input data and cannot generate FEM meshes
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Disadvantages of CSG: only Boolean operations are allowed (severely restricting the range of shapes), local modification functions such as move surface/lifting and rounding cannot be used, and it is computationally challenging to derive boundary surfaces, edges, and connectivity needed for display, NC tool path calculation, and tolerance analysis.}
+
+\bigskip\hrule\bigskip
+
+% Q74
+\noindent\textbf{Q74.} Boundary representation (B-Rep) is best described as:
+
+\begin{enumerate}[label=\Alph*.]
+    \item A data structure that stores the history of Boolean operations in a tree
+    \item A data structure that stores boundary information for solids including vertices, edges, faces, and how they connect
+    \item An aggregate of simple solid shapes such as cubes used to approximate a solid
+    \item A data structure that stores parametric constraints and dimensional relationships
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{B-Rep stores the basic elements that compose the boundaries of a solid (vertices, edges, and faces) along with information on how they connect.}
+
+\bigskip\hrule\bigskip
+
+% Q75
+\noindent\textbf{Q75.} By ignoring the Face Table in boundary representation, we can:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Generate NC tool paths
+    \item Store a wireframe model
+    \item Calculate mass properties
+    \item Perform Boolean operations
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{By ignoring the Face Table, the B-Rep data structure can be used to store wireframe models. Wireframe models can also be used as a data structure for computer-aided drafting systems by ignoring the z-coordinate.}
+
+\bigskip\hrule\bigskip
+
+% Q76
+\noindent\textbf{Q76.} Which of the following are drawbacks of traditional boundary representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Only Boolean operations are allowed and local modifications cannot be used
+    \item Designed to store only polyhedra (curved faces need extra equations), faces with internal boundaries require bridge edges, variable table size is difficult to manage, and searching for connectivity is very inefficient
+    \item Cannot be converted to CSG and does not support parametric modelling
+    \item Requires large amounts of input data and cannot generate FEM meshes
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{B-Rep drawbacks: designed to store polyhedra (curved faces and edges need surface and curve equations stored separately), faces with external and internal boundaries cannot be stored in a single list (require bridge edges), the variable number of edges per face makes table size management complex, and searching for connectivity information is very inefficient.}
+
+\bigskip\hrule\bigskip
+
+% Q77
+\noindent\textbf{Q77.} Which of the following are alternative data structures used to store boundary representation of solids without the drawbacks of traditional B-Rep?
+
+\begin{enumerate}[label=\Alph*.]
+    \item CSG tree and octree representation
+    \item Half-edge data structure and winged-edge data structure
+    \item Voxel representation and cell representation
+    \item Decomposition model and CSG tree
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Two alternative data structures that avoid the drawbacks of traditional B-Rep are the half-edge data structure and the winged-edge data structure.}
+
+\bigskip\hrule\bigskip
+
+% Q78
+\noindent\textbf{Q78.} In half-edge data structures \_\_\_ play a major role; in winged-edge data structures \_\_\_ play a major role.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Vertices, faces
+    \item Faces, edges
+    \item Edges, vertices
+    \item Loops, vertices
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In half-edge data structures, faces play a major role. In winged-edge data structures, edges play a major role.}
+
+\bigskip\hrule\bigskip
+
+% Q79
+\noindent\textbf{Q79.} Which of the following best describes a decomposition model structure?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Stores the history of Boolean operations on primitives
+    \item Stores boundary information as vertices, edges, and faces
+    \item Describes a solid approximately as an aggregate of simple solids such as cubes
+    \item Stores curve equations and connectivity information for wireframe models
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{A decomposition model describes a solid approximately as an aggregate of simple solids such as cubes. Many decomposition models are possible depending on the choice of simple solid and method of aggregation.}
+
+\bigskip\hrule\bigskip
+
+% Q80
+\noindent\textbf{Q80.} Which of the following is an example of a decomposition model and data structure?
+
+\begin{enumerate}[label=\Alph*.]
+    \item B-Rep
+    \item CSG tree
+    \item Voxel representation
+    \item Half-edge data structure
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Voxel representation (along with octree and cell representation) is a type of decomposition model. B-Rep and CSG tree are the other main data structures for solid modelling; the half-edge is an alternative B-Rep structure.}
+
+\bigskip\hrule\bigskip
+
+% Q81
+\noindent\textbf{Q81.} Which of the following correctly lists all advantages of voxel representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Any solid can be represented; mass properties are easy to calculate; Boolean operations are easy; can describe space excluding the solid
+    \item Exact representation of the original solid; low memory requirements; standard in solid modelling systems
+    \item Computationally simple; no approximation error; widely used in CAD systems
+    \item Can represent any solid; no memory limitations; exact Boolean operations
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Advantages of voxel representation: any solid of any shape can be represented (approximated); mass property calculations are easy; Boolean operations of two solids are easy; and it can describe space excluding the solid (useful for robot path planning and volume capacity calculations).}
+
+\bigskip\hrule\bigskip
+
+% Q82
+\noindent\textbf{Q82.} Which of the following are all disadvantages of voxel representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Cannot represent complex shapes and Boolean operations are difficult
+    \item Memory required increases drastically as voxel size decreases, inherently an approximation, and not usually used as mathematical representation in solid modelling systems
+    \item Searching for connectivity is inefficient and curved faces cannot be represented
+    \item Only polyhedra can be stored and bridge edges are required for internal boundaries
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Disadvantages of voxel representation: memory required increases drastically as voxel size decreases; it is inherently an approximation of the original solid; and it is not usually used as the mathematical representation in solid modelling systems.}
+
+\bigskip\hrule\bigskip
+
+% Q83
+\noindent\textbf{Q83.} What is the key difference between voxel representation and octree representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Voxels use triangular cells; octrees use cubic cells
+    \item Voxel representation divides cubic space with equally spaced grid planes; octree divides the space into eight cubes using mid-planes (each octant is 1/8 of its parent), reducing storage space by not subdividing regions completely inside or outside the solid
+    \item Voxels support exact representation; octrees are always approximate
+    \item Octrees use uniform grid spacing; voxels use adaptive subdivision
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Voxel representation divides the cubic space containing the solid by equally spaced grid planes along x, y, z. Octree representation divides the same space into eight cubes by introducing mid-planes, with each cube being 1/8 of its parent (octant). Octrees reduce storage space by not subdividing regions that are completely inside or outside the solid.}
+
+\bigskip\hrule\bigskip
+
+% Q84
+\noindent\textbf{Q84.} What is the key difference between voxel representation and cell representation?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Voxels use adaptive cell sizes; cell representation uses uniform cubes
+    \item Voxel representation uses uniform cubes; cell representation has no restrictions on cell shape (tetrahedra, hexahedra, etc.) and any solid can be represented with only a small number of simple cells
+    \item Cell representation is only used for visualization; voxels are used for FEM
+    \item There is no practical difference between voxel and cell representation
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Voxel representation uses uniform cubes. Cell representation has no imposed restrictions on the shape of the cell --- any simple cell shape is allowed. Any solid can be represented by only a small number of simple cells. Cell representation is used for finite element models (FEM), using tetrahedra and hexahedra cells.}
+
+\bigskip\hrule\bigskip
+
+% Q85
+\noindent\textbf{Q85.} What is the primary application of cell representation in geometric modelling?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Medical imaging and CT scan visualization
+    \item Representing finite element models (FEM) using tetrahedra and hexahedra cells
+    \item Robot path planning and obstacle avoidance
+    \item NC tool path generation
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Cell representation is used to represent finite element models (FEM). Tetrahedra and hexahedra cells are the cell types used.}
+
+\bigskip\hrule\bigskip
+
+% Q86
+\noindent\textbf{Q86.} Euler operators:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Store the history of Boolean operations on primitives
+    \item Allow for modifications of the data within the B-Rep data structure by adding or deleting vertices, edges, and faces
+    \item Convert CSG representation to B-Rep
+    \item Define the connectivity between voxels in a decomposition model
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Euler operators modify the data in the B-Rep data structure. They allow for modelling functions by bookkeeping operations that update the data, adding or deleting vertices, edges, and faces.}
+
+\bigskip\hrule\bigskip
+
+% Q87
+\noindent\textbf{Q87.} Euler operators focus on manipulating which data structure?
+
+\begin{enumerate}[label=\Alph*.]
+    \item CSG tree
+    \item Voxel representation
+    \item Boundary representation (B-Rep)
+    \item Octree representation
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Euler operators focus on operations manipulating the B-Rep data structure. Most modelling systems are solely or in part built based on B-Rep data structure.}
+
+\bigskip\hrule\bigskip
+
+% Q88
+\noindent\textbf{Q88.} How do Euler operators ensure the manipulated model is always a valid solid?
+
+\begin{enumerate}[label=\Alph*.]
+    \item By always satisfying either the Euler formula (for solids without holes in faces) or the Euler-Poincaré formula (for solids with holes in faces)
+    \item By checking that the number of vertices equals the number of edges
+    \item By ensuring the solid has no curved surfaces
+    \item By verifying that Boolean operations are performed in the correct sequence
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{Euler operators ensure a valid solid by always satisfying either the Euler formula $V - E + F = 2$ (for solids without holes in faces) or the Euler-Poincaré formula (for solids with holes in faces).}
+
+\bigskip\hrule\bigskip
+
+% Q89
+\noindent\textbf{Q89.} A solid has 16 vertices, 24 edges, 11 faces, 1 hole loop, 0 through holes, and 1 shell. Is this a valid solid? Use the Euler-Poincaré formula: $V - E + F - H = 2(S - P)$.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Yes, it is a valid solid ($16 - 24 + 11 - 1 = 2(1 - 0) \Rightarrow 2 = 2$ \checkmark)
+    \item No, it is not a valid solid
+    \item Cannot be determined without more information
+    \item Yes, but only if it has no curved surfaces
+\end{enumerate}
+
+\textbf{Answer: A} \\
+\textit{$V - E + F - H = 16 - 24 + 11 - 1 = 2$ and $2(S - P) = 2(1 - 0) = 2$. Since $2 = 2$, the solid satisfies the Euler-Poincaré formula and is a valid solid.}
+
+\bigskip\hrule\bigskip
+
+% Q90
+\noindent\textbf{Q90.} ``Every point on a surface has a neighbourhood that is homeomorphic to a 2D disc.'' This statement describes a \_\_\_ model.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Non-manifold
+    \item Voxel
+    \item Manifold
+    \item Decomposition
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{This is the definition of a manifold model. In a manifold model, every point on the surface has a neighbourhood that is homeomorphic to a two-dimensional disc.}
+
+\bigskip\hrule\bigskip
+
+% Q91
+\noindent\textbf{Q91.} Which of the following are non-manifold conditions?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A face with a hole loop and a surface with an open boundary
+    \item Surfaces touching at a single point; two surfaces touching along an open or closed curve; two distinct enclosed volumes sharing a face, edge, or vertex as a common boundary
+    \item A solid with through holes and surface depressions
+    \item Curved surfaces and non-planar faces in a solid model
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Non-manifold conditions include: surfaces touching at a single point; two surfaces touching along an open or closed curve; and two distinct enclosed volumes sharing a face, edge, or vertex as a common boundary.}
+
+\bigskip\hrule\bigskip
+
+% Q92
+\noindent\textbf{Q92.} Manifold modelling systems yield only \_\_\_ models.
+
+\begin{enumerate}[label=\Alph*.]
+    \item Parametric
+    \item Surface
+    \item Manufacturable
+    \item Wireframe
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Manifold modelling systems yield only manufacturable models. Non-manifold systems help designers in the design process by allowing abstract modelling with mixed-dimension models.}
+
+\bigskip\hrule\bigskip
+
+% Q93
+\noindent\textbf{Q93.} What is the advantage of a non-manifold modelling system?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Yields only manufacturable models, ensuring all designs can be produced
+    \item Allows designers to create abstract models in the design process, including mixed-dimension models with dangling edges (1D), surfaces (2D), and solids (3D) in the same environment
+    \item Eliminates the need for Boolean operations
+    \item Automatically converts designs to G-code for CNC machining
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Non-manifold systems help designers in the design process by allowing the creation of abstract models. They support sketching, designing, and analysis in the same environment with a unified representation of wireframe, surface, cellular, and solid models simultaneously.}
+
+\bigskip\hrule\bigskip
+
+% Q94
+\noindent\textbf{Q94.} Which of the following is an example of a non-manifold modelling system?
+
+\begin{enumerate}[label=\Alph*.]
+    \item SolidWorks
+    \item CATIA
+    \item Autodesk Fusion 360
+    \item MasterCAM
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Autodesk Fusion 360 is an example of a non-manifold modelling system. It supports surfaces, dangling edges, and solids simultaneously.}
+
+\bigskip\hrule\bigskip
+
+% Q95
+\noindent\textbf{Q95.} Assembly modelling allows for:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Automatic generation of G-code for all parts in the assembly
+    \item Tracking of parts and their relationships, checking if parts fit together, allowing different designers to work on different parts, and immediately visible design changes
+    \item Converting solid models to surface models automatically
+    \item Performing topology optimization across all parts simultaneously
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Assembly modelling allows: checking if different parts fit together, keeping track of parts and their relationships, different designers working on different parts, and design changes being immediately visible.}
+
+\bigskip\hrule\bigskip
+
+% -------------------------------------------------------
+% CHAPTER 6 - CURVES AND SURFACES
+% -------------------------------------------------------
+\section*{Chapter 6: Representation and Manipulation of Curves and Surfaces}
+
+% Q96
+\noindent\textbf{Q96.} Which general form of curve equation is best suited for curve evaluation (calculating points at an interval along a curve)?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Implicit non-parametric form
+    \item Explicit non-parametric form
+    \item Parametric form
+    \item Both non-parametric forms equally
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The parametric form is the most popular form for representing curves and surfaces in CAD systems. Curve evaluation is more challenging using the non-parametric form --- it is unclear which variable to choose as the independent variable and may result in two values for the dependent variable.}
+
+\bigskip\hrule\bigskip
+
+% Q97
+\noindent\textbf{Q97.} Most profile curves in mechanical components can be represented with:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Bezier curves only
+    \item B-spline curves only
+    \item Conic sections
+    \item Sweep surfaces
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{Most profile curves of mechanical components can be represented with conic sections because most mechanical components have axial symmetry.}
+
+\bigskip\hrule\bigskip
+
+% Q98
+\noindent\textbf{Q98.} Which of the following statements about curve continuity is true?
+
+\begin{enumerate}[label=\Alph*.]
+    \item C0 continuity means f'(x) = g'(x)
+    \item C1 continuity means f(x) = g(x)
+    \item C2 continuity means f''(x) = g''(x)
+    \item C2 continuity means f'(x) = g'(x)
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{C0 (position): f(x) = g(x). C1 (tangent): f'(x) = g'(x). C2 (curvature): f''(x) = g''(x). Most CAD software uses 3rd degree curves because two 3rd degree curves can be combined with C2 continuity guaranteed at the connection point.}
+
+\bigskip\hrule\bigskip
+
+% Q99
+\noindent\textbf{Q99.} Which of the following statements about Bezier curves is true?
+
+\begin{enumerate}[label=\Alph*.]
+    \item A cubic Bezier curve is defined by three control points
+    \item The degree of the Bezier curve is independent of the number of control points
+    \item The Bezier curve is defined by the vertices of a polygon that encloses the resulting curve
+    \item Bezier blending functions have non-zero values only over a limited portion of the parameter interval
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The Bezier curve is defined by the vertices of a polygon that encloses the resulting curve. A cubic Bezier curve is defined by four (not three) control points. The degree depends on the number of control points (unlike B-splines). Local control (non-zero over limited interval) is a B-spline advantage, not Bezier.}
+
+\bigskip\hrule\bigskip
+
+% Q100
+\noindent\textbf{Q100.} The degree of a Bezier curve is determined by:
+
+\begin{enumerate}[label=\Alph*.]
+    \item The order of the knot values
+    \item The number of control points
+    \item The homogeneous weights assigned to control points
+    \item The parameter range of the curve
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The degree of a Bezier curve is determined by the number of control points. This is a disadvantage compared to B-splines, where the degree is independent of the number of control points.}
+
+\bigskip\hrule\bigskip
+
+% Q101
+\noindent\textbf{Q101.} True or False: In B-splines, the degree of the curve is dependent on the number of control points.
+
+\begin{enumerate}[label=\Alph*.]
+    \item True
+    \item False
+\end{enumerate}
+
+\textbf{Answer: B (False)} \\
+\textit{This is FALSE --- one of the key advantages of B-splines over Bezier curves is that the degree of the curve is INDEPENDENT of the number of control points.}
+
+\bigskip\hrule\bigskip
+
+% Q102
+\noindent\textbf{Q102.} For a non-uniform B-spline curve, the knots are:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Uniformly spaced
+    \item Non-uniformly spaced
+    \item Always periodic
+    \item Always duplicated at the first and last positions
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{For a non-uniform B-spline curve, the knots are non-uniformly spaced. If a B-spline gets edited, knots are added or removed and are no longer uniformly spaced, resulting in a non-uniform B-spline.}
+
+\bigskip\hrule\bigskip
+
+% Q103
+\noindent\textbf{Q103.} True or False: For a B-spline with periodic knots, the curve does not pass through the first and last control point.
+
+\begin{enumerate}[label=\Alph*.]
+    \item True
+    \item False
+\end{enumerate}
+
+\textbf{Answer: A (True)} \\
+\textit{For periodic knots, the curve does not pass through the first and last control point. For non-periodic knots, the curve does pass through the first and last control point.}
+
+\bigskip\hrule\bigskip
+
+% Q104
+\noindent\textbf{Q104.} Which of the following statements is true for a NURBS curve?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Knot values are always uniform for NURBS
+    \item NURBS stands for Nonlinear Rational Bezier Splines
+    \item The blending functions of NURBS are divided by the weight $w_i$, in contrast to polynomial B-splines
+    \item B-splines can be used to represent NURBS
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{The word ``Rational'' in NURBS comes from how the blending functions are determined --- they are divided by the weight $w$. This is in contrast to polynomial B-splines. NURBS stands for Nonuniform Rational B-Splines.}
+
+\bigskip\hrule\bigskip
+
+% Q105
+\noindent\textbf{Q105.} Which of the following are applications of NURBS curves?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Generating FEM meshes and NC tool path calculation
+    \item Computer graphics (perspective projections, depth of field) and exact representation of conic sections
+    \item Creating process plans and manufacturing sequences
+    \item Storing boundary information for solid models
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{NURBS curves are used in: computer graphics (perspective projections and depth of field), and for the exact representation of conic sections (parabola, circle, ellipse, hyperbola).}
+
+\bigskip\hrule\bigskip
+
+% Q106
+\noindent\textbf{Q106.} Which of the following statements is true for a NURBS curve?
+
+\begin{enumerate}[label=\Alph*.]
+    \item The equation of a NURBS curve is derived by multiplying the curve in homogenous projective space
+    \item The equation of a NURBS curve is derived by dividing the curve in the homogenous projective space
+    \item NURBS curves cannot represent circular arcs exactly
+    \item NURBS curves become Bezier curves when all weights $w_i = 1$
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The equation of the NURBS is derived by dividing the curve in the homogenous projective space. Note: when $w_i = 1$ for all control points, the NURBS curve becomes a B-spline (not Bezier directly --- Bezier is a special case of B-spline).}
+
+\bigskip\hrule\bigskip
+
+% Q107
+\noindent\textbf{Q107.} How can the control points of a NURBS curve be modified?
+
+\begin{enumerate}[label=\Alph*.]
+    \item By changing only the x, y, and z coordinates --- same as B-splines
+    \item By changing x, y, and z coordinates as well as the homogeneous coordinate $w_i$, allowing more versatile modification than B-splines
+    \item By changing only the homogeneous weight $w_i$
+    \item By adding or removing knot values only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{NURBS control points can be modified by changing x, y, and z coordinates as well as the homogeneous coordinate $w_i$. B-spline control points can only be modified by changing x, y, and z. The additional $w_i$ parameter allows more versatile modification of the NURBS curve.}
+
+\bigskip\hrule\bigskip
+
+% Q108
+\noindent\textbf{Q108.} Which of the following statements is true regarding conic sections and NURBS?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Conic sections can be exactly represented by both B-splines and NURBS
+    \item Conic sections can be exactly represented by B-splines only
+    \item Conic sections cannot be represented by B-splines or NURBS
+    \item Conic sections can be exactly represented by NURBS only; B-splines can only approximate conic sections
+\end{enumerate}
+
+\textbf{Answer: D} \\
+\textit{Conic sections can be exactly represented by NURBS curves. B-splines can only approximate conic sections. Conic sections, Bezier curves, and B-splines can all be converted to NURBS curves.}
+
+\bigskip\hrule\bigskip
+
+% Q109
+\noindent\textbf{Q109.} What is the key difference between a Bezier curve and a B-spline?
+
+\begin{enumerate}[label=\Alph*.]
+    \item In a Bezier curve the degree is independent of the number of control points; in a B-spline the degree depends on the number of control points
+    \item In a Bezier curve the degree depends on the number of control points; in a B-spline the degree is independent of the number of control points
+    \item Both Bezier curves and B-splines have degree independent of the number of control points
+    \item Both Bezier curves and B-splines have degree dependent on the number of control points
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{In a Bezier curve, the degree of the curve depends on the number of control points. In a B-spline, the degree of the curve is independent of the number of control points. Additionally, B-spline blending functions have non-zero values only over a limited portion of the parameter interval (local control).}
+
+\bigskip\hrule\bigskip
+
+% Q110
+\noindent\textbf{Q110.} Which of the following surfaces can be exactly represented by a NURBS surface?
+
+\begin{enumerate}[label=\Alph*.]
+    \item Bezier surfaces, B-spline surfaces, and sweep surfaces
+    \item Cylindrical, conical, spherical, paraboloidal, and hyperboloidal surfaces (quadric surfaces)
+    \item Only flat planar surfaces
+    \item Surfaces of revolution only
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{The NURBS surface equation can exactly represent cylindrical, conical, spherical, paraboloidal, and hyperboloidal surfaces. These are called quadric surfaces because their surface equations have degree 2 in parameters u and v.}
+
+\bigskip\hrule\bigskip
+
+% Q111
+\noindent\textbf{Q111.} A sweep surface is:
+
+\begin{enumerate}[label=\Alph*.]
+    \item A surface obtained by rotating a profile curve about an axis
+    \item A surface generated by transforming a curve $C(u)$ by a transformation rule $T(w)$, expressed as $P(u,w) = C(u)T(w)$
+    \item A surface defined by interpolating between a set of control points
+    \item A surface created by a Boolean operation between two primitives
+\end{enumerate}
+
+\textbf{Answer: B} \\
+\textit{Sweep surfaces are generated by transforming a curve $C(u)$ by a transformation rule $T(w)$, expressed as $P(u,w) = C(u)T(w)$. The transformation $T(w)$ is a 4×4 matrix and the curve is written in homogeneous coordinates.}
+
+\bigskip\hrule\bigskip
+
+% Q112
+\noindent\textbf{Q112.} A surface of revolution is:
+
+\begin{enumerate}[label=\Alph*.]
+    \item Generated by translating a curve along a straight axis
+    \item Generated by extruding a profile curve perpendicular to a plane
+    \item A special case of a swept surface, obtained when a space curve (profile) is rotated about an axis in space
+    \item A surface created by interpolating between multiple cross-sectional curves
+\end{enumerate}
+
+\textbf{Answer: C} \\
+\textit{A surface of revolution is a special case of a swept surface. It is obtained when a space curve (the profile) is rotated about an axis $r=(r_x, r_y, r_z)$ in space. The rotation angle can be 360° or less.}
+
+\bigskip
+
+
+\end{document}
